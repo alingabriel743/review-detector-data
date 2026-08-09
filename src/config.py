@@ -62,7 +62,7 @@ MARKER_CATEGORIES = {
 
 # Classifier
 CLASSIFIER_PATH = MODELS_DIR / "classifier.joblib"
-TEST_SPLIT = 0.2
+TEST_SPLIT = 0.3
 RANDOM_SEED = 42
 
 # RAG
