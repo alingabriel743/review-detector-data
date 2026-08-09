@@ -13,9 +13,6 @@ Procedure:
   5. Report: FP rate (recent human reviews classified as AI), marker score comparison
      (PeerRead 2016-17 human vs. ICLR 2024 human vs. AI-generated).
 
-Note: We use the rule-based extractor here (not LLM-based) to avoid Gemini quota.
-The rule-based XGBoost achieves 98.63% accuracy vs 99.66% for LLM-based, so results
-are directionally valid. We note this limitation explicitly in the response.
 """
 from __future__ import annotations
 
