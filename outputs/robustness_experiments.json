@@ -1,0 +1,94 @@
+{
+  "table8_ablation": {
+    "All 8 markers": {
+      "n_features": 8,
+      "accuracy": 0.9965694682675815,
+      "auc_roc": 0.9997772324865282,
+      "f1": 0.993322203672788
+    },
+    "Remove standardized_structure": {
+      "n_features": 7,
+      "accuracy": 0.9931389365351629,
+      "auc_roc": 0.9997445150115474,
+      "f1": 0.9867330016583747
+    },
+    "Remove generic_domain_language": {
+      "n_features": 7,
+      "accuracy": 0.9974271012006861,
+      "auc_roc": 0.9996954387990763,
+      "f1": 0.994991652754591
+    },
+    "Remove both (6 markers)": {
+      "n_features": 6,
+      "accuracy": 0.9931389365351629,
+      "auc_roc": 0.9996713818321786,
+      "f1": 0.9867330016583747
+    },
+    "Top 4 markers only": {
+      "n_features": 4,
+      "accuracy": 0.9819897084048027,
+      "auc_roc": 0.9978748075442648,
+      "f1": 0.9660194174757282
+    },
+    "Top 2 markers only": {
+      "n_features": 2,
+      "accuracy": 0.9416809605488851,
+      "auc_roc": 0.9870390685142417,
+      "f1": 0.8978978978978979
+    }
+  },
+  "table12_per_subset": {
+    "Human (PeerRead)": {
+      "n": 1732,
+      "accuracy": 0.9976905311778291,
+      "errors": 4
+    },
+    "AI - Neutral (Gen-Review, GPT-4o)": {
+      "n": 295,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "AI - Adversarial (Claude Sonnet 4.6)": {
+      "n": 153,
+      "accuracy": 0.9803921568627451,
+      "errors": 3
+    },
+    "AI - Adversarial (GPT 5.4)": {
+      "n": 152,
+      "accuracy": 0.9868421052631579,
+      "errors": 2
+    },
+    "Overall": {
+      "n": 2332,
+      "accuracy": 0.9961406518010292,
+      "errors": 9
+    }
+  },
+  "table13_length_control": {
+    "8 markers (no length)": {
+      "accuracy": 0.9965694682675815,
+      "auc_roc": 0.9997772324865282,
+      "f1": 0.993322203672788
+    },
+    "8 markers + length": {
+      "accuracy": 0.9987135506003431,
+      "auc_roc": 0.9999855658198614,
+      "f1": 0.9974979149291076
+    },
+    "Length only": {
+      "accuracy": 0.9245283018867925,
+      "auc_roc": 0.972287817551963,
+      "f1": 0.8702064896755162
+    },
+    "8 markers, length-balanced (n=1162)": {
+      "length_range": [
+        414.0,
+        503.0
+      ],
+      "n": 1162,
+      "accuracy": 0.9856733524355301,
+      "auc_roc": 0.9994207152236039,
+      "f1": 0.9895615866388309
+    }
+  }
+}

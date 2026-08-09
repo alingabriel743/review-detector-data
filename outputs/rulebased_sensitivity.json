@@ -1,0 +1,329 @@
+{
+  "experiment": "E3_rulebased_sensitivity",
+  "test_metrics_rulebased": {
+    "accuracy": 0.9879931389365352,
+    "precision": 0.9847457627118644,
+    "recall": 0.9683333333333334,
+    "f1": 0.9764705882352941,
+    "auc_roc": 0.9991791762894535,
+    "confusion_matrix": [
+      [
+        1723,
+        9
+      ],
+      [
+        19,
+        581
+      ]
+    ],
+    "fpr": 0.005196304849884526,
+    "fnr": 0.03166666666666667,
+    "n": 2332
+  },
+  "per_subset_accuracy_rulebased": {
+    "adversarial_bedrock_claude": {
+      "n": 153,
+      "accuracy": 0.934640522875817,
+      "errors": 10
+    },
+    "adversarial_gpt": {
+      "n": 152,
+      "accuracy": 0.9539473684210527,
+      "errors": 7
+    },
+    "genreview_ai_neutral": {
+      "n": 295,
+      "accuracy": 0.9932203389830508,
+      "errors": 2
+    },
+    "peerread_acl_2017": {
+      "n": 82,
+      "accuracy": 0.9634146341463414,
+      "errors": 3
+    },
+    "peerread_conll_2016": {
+      "n": 14,
+      "accuracy": 0.9285714285714286,
+      "errors": 1
+    },
+    "peerread_iclr_2017": {
+      "n": 1636,
+      "accuracy": 0.9969437652811736,
+      "errors": 5
+    }
+  },
+  "marker_correlations_llm_vs_rule": {
+    "standardized_structure": {
+      "pearson_r": 0.7365981471889941,
+      "spearman_rho": 0.5546889564037094,
+      "llm_mean": 0.2699009264024704,
+      "rule_mean": 0.2873648996397324,
+      "llm_std": 0.2999223230441199,
+      "rule_std": 0.35094153799625405
+    },
+    "predictable_criticism": {
+      "pearson_r": 0.3199351025276635,
+      "spearman_rho": 0.26582149357222223,
+      "llm_mean": 0.2679722079258878,
+      "rule_mean": 0.03390375707668554,
+      "llm_std": 0.20153599640830983,
+      "rule_std": 0.09770353342606874
+    },
+    "excessive_balance": {
+      "pearson_r": 0.2012959772047701,
+      "spearman_rho": 0.17615322435722666,
+      "llm_mean": 0.3311785898095728,
+      "rule_mean": 0.016153757076685538,
+      "llm_std": 0.22393425877677653,
+      "rule_std": 0.07273405195278607
+    },
+    "linguistic_homogeneity": {
+      "pearson_r": 0.4164046420866112,
+      "spearman_rho": 0.43659552663737977,
+      "llm_mean": 0.5319956253216676,
+      "rule_mean": 0.5274911219763253,
+      "llm_std": 0.17138477650452666,
+      "rule_std": 0.13425254103554354
+    },
+    "generic_domain_language": {
+      "pearson_r": 0.6017744519909215,
+      "spearman_rho": 0.4461050644220697,
+      "llm_mean": 0.33288600102933613,
+      "rule_mean": 0.0634650025733402,
+      "llm_std": 0.22329527099562768,
+      "rule_std": 0.14989848489783164
+    },
+    "conceptual_feedback": {
+      "pearson_r": 0.5237901551864714,
+      "spearman_rho": 0.5826959038359072,
+      "llm_mean": 0.5224832732887288,
+      "rule_mean": 0.7926145136387032,
+      "llm_std": 0.2271149450243493,
+      "rule_std": 0.32219654182650537
+    },
+    "absence_personal_signals": {
+      "pearson_r": 0.6033322262381257,
+      "spearman_rho": 0.6872771275752108,
+      "llm_mean": 0.4211914565105506,
+      "rule_mean": 0.8339670612454967,
+      "llm_std": 0.31547992325247515,
+      "rule_std": 0.28060155620796234
+    },
+    "repetition_patterns": {
+      "pearson_r": 0.7694031906193665,
+      "spearman_rho": 0.6505320094192557,
+      "llm_mean": 0.22654915079773547,
+      "rule_mean": 0.054049150797735465,
+      "llm_std": 0.20673317660168225,
+      "rule_std": 0.07426242678474948
+    }
+  },
+  "subset_score_divergence": {
+    "peerread_iclr_2017": {
+      "n": 5458,
+      "llm_mean": {
+        "standardized_structure": 0.18718761451080984,
+        "predictable_criticism": 0.21089226823012094,
+        "excessive_balance": 0.2657566874312935,
+        "linguistic_homogeneity": 0.5264089410040308,
+        "generic_domain_language": 0.2841535360938073,
+        "conceptual_feedback": 0.5062623671674605,
+        "absence_personal_signals": 0.4086899963356541,
+        "repetition_patterns": 0.1640930743862221
+      },
+      "rule_mean": {
+        "standardized_structure": 0.15610113594723343,
+        "predictable_criticism": 0.00971051667277391,
+        "excessive_balance": 0.006833638695492855,
+        "linguistic_homogeneity": 0.5127618175155734,
+        "generic_domain_language": 0.01942103334554782,
+        "conceptual_feedback": 0.860461707585196,
+        "absence_personal_signals": 0.9060106266031512,
+        "repetition_patterns": 0.03674862587028216
+      },
+      "llm_minus_rule": {
+        "standardized_structure": 0.03108647856357641,
+        "predictable_criticism": 0.20118175155734702,
+        "excessive_balance": 0.25892304873580063,
+        "linguistic_homogeneity": 0.013647123488457424,
+        "generic_domain_language": 0.26473250274825944,
+        "conceptual_feedback": -0.3541993404177355,
+        "absence_personal_signals": -0.4973206302674971,
+        "repetition_patterns": 0.12734444851593993
+      },
+      "llm_minus_rule_mean": 0.00567442286551853
+    },
+    "genreview_ai_neutral": {
+      "n": 1000,
+      "llm_mean": {
+        "standardized_structure": 0.8486999999999998,
+        "predictable_criticism": 0.6653300000000001,
+        "excessive_balance": 0.74752,
+        "linguistic_homogeneity": 0.8098000000000001,
+        "generic_domain_language": 0.7929100000000001,
+        "conceptual_feedback": 0.8396100000000001,
+        "absence_personal_signals": 0.8937500000000003,
+        "repetition_patterns": 0.6958099999999999
+      },
+      "rule_mean": {
+        "standardized_structure": 0.9942,
+        "predictable_criticism": 0.12875,
+        "excessive_balance": 0.057280000000000005,
+        "linguistic_homogeneity": 0.6885260000000001,
+        "generic_domain_language": 0.35575,
+        "conceptual_feedback": 0.9982000000000001,
+        "absence_personal_signals": 1.0,
+        "repetition_patterns": 0.19232799999999997
+      },
+      "llm_minus_rule": {
+        "standardized_structure": -0.14550000000000018,
+        "predictable_criticism": 0.5365800000000001,
+        "excessive_balance": 0.69024,
+        "linguistic_homogeneity": 0.12127399999999999,
+        "generic_domain_language": 0.4371600000000001,
+        "conceptual_feedback": -0.15859,
+        "absence_personal_signals": -0.10624999999999973,
+        "repetition_patterns": 0.503482
+      },
+      "llm_minus_rule_mean": 0.23479950000000005
+    },
+    "adversarial_gpt": {
+      "n": 500,
+      "llm_mean": {
+        "standardized_structure": 0.05260000000000001,
+        "predictable_criticism": 0.17726,
+        "excessive_balance": 0.2916,
+        "linguistic_homogeneity": 0.29919999999999997,
+        "generic_domain_language": 0.14311999999999997,
+        "conceptual_feedback": 0.3153,
+        "absence_personal_signals": 0.0417,
+        "repetition_patterns": 0.09592000000000002
+      },
+      "rule_mean": {
+        "standardized_structure": 0.2416,
+        "predictable_criticism": 0.0455,
+        "excessive_balance": 0.019980000000000005,
+        "linguistic_homogeneity": 0.459352,
+        "generic_domain_language": 0.008,
+        "conceptual_feedback": 0.2952,
+        "absence_personal_signals": 0.26322600000000007,
+        "repetition_patterns": 0.00831
+      },
+      "llm_minus_rule": {
+        "standardized_structure": -0.189,
+        "predictable_criticism": 0.13176,
+        "excessive_balance": 0.27162000000000003,
+        "linguistic_homogeneity": -0.16015200000000002,
+        "generic_domain_language": 0.13511999999999996,
+        "conceptual_feedback": 0.020100000000000007,
+        "absence_personal_signals": -0.22152600000000006,
+        "repetition_patterns": 0.08761000000000002
+      },
+      "llm_minus_rule_mean": 0.009441499999999992
+    },
+    "adversarial_bedrock_claude": {
+      "n": 500,
+      "llm_mean": {
+        "standardized_structure": 0.07720000000000002,
+        "predictable_criticism": 0.20148000000000002,
+        "excessive_balance": 0.26189999999999997,
+        "linguistic_homogeneity": 0.2981,
+        "generic_domain_language": 0.16363999999999998,
+        "conceptual_feedback": 0.32989999999999997,
+        "absence_personal_signals": 0.04750000000000001,
+        "repetition_patterns": 0.10529999999999999
+      },
+      "rule_mean": {
+        "standardized_structure": 0.2348,
+        "predictable_criticism": 0.109,
+        "excessive_balance": 0.032634,
+        "linguistic_homogeneity": 0.47080600000000006,
+        "generic_domain_language": 0.0215,
+        "conceptual_feedback": 0.242,
+        "absence_personal_signals": 0.27723000000000003,
+        "repetition_patterns": 0.012600000000000002
+      },
+      "llm_minus_rule": {
+        "standardized_structure": -0.1576,
+        "predictable_criticism": 0.09248000000000002,
+        "excessive_balance": 0.22926599999999997,
+        "linguistic_homogeneity": -0.17270600000000008,
+        "generic_domain_language": 0.14214,
+        "conceptual_feedback": 0.08789999999999998,
+        "absence_personal_signals": -0.22973000000000002,
+        "repetition_patterns": 0.09269999999999999
+      },
+      "llm_minus_rule_mean": 0.01055624999999998
+    },
+    "peerread_acl_2017": {
+      "n": 275,
+      "llm_mean": {
+        "standardized_structure": 0.5596363636363636,
+        "predictable_criticism": 0.25229090909090907,
+        "excessive_balance": 0.32181818181818184,
+        "linguistic_homogeneity": 0.4888363636363637,
+        "generic_domain_language": 0.29450909090909094,
+        "conceptual_feedback": 0.43454545454545457,
+        "absence_personal_signals": 0.34716363636363634,
+        "repetition_patterns": 0.22818181818181818
+      },
+      "rule_mean": {
+        "standardized_structure": 0.5149090909090909,
+        "predictable_criticism": 0.015454545454545455,
+        "excessive_balance": 0.016952727272727272,
+        "linguistic_homogeneity": 0.4684763636363637,
+        "generic_domain_language": 0.05545454545454546,
+        "conceptual_feedback": 0.6421818181818182,
+        "absence_personal_signals": 0.8473527272727273,
+        "repetition_patterns": 0.054349090909090916
+      },
+      "llm_minus_rule": {
+        "standardized_structure": 0.04472727272727273,
+        "predictable_criticism": 0.23683636363636362,
+        "excessive_balance": 0.30486545454545455,
+        "linguistic_homogeneity": 0.02035999999999999,
+        "generic_domain_language": 0.2390545454545455,
+        "conceptual_feedback": -0.20763636363636362,
+        "absence_personal_signals": -0.5001890909090909,
+        "repetition_patterns": 0.17383272727272725
+      },
+      "llm_minus_rule_mean": 0.03898136363636365
+    },
+    "peerread_conll_2016": {
+      "n": 39,
+      "llm_mean": {
+        "standardized_structure": 0.21794871794871795,
+        "predictable_criticism": 0.1935897435897436,
+        "excessive_balance": 0.2730769230769231,
+        "linguistic_homogeneity": 0.47820512820512817,
+        "generic_domain_language": 0.23076923076923078,
+        "conceptual_feedback": 0.40641025641025647,
+        "absence_personal_signals": 0.23205128205128206,
+        "repetition_patterns": 0.15256410256410258
+      },
+      "rule_mean": {
+        "standardized_structure": 0.18974358974358974,
+        "predictable_criticism": 0.00641025641025641,
+        "excessive_balance": 0.0,
+        "linguistic_homogeneity": 0.4761794871794872,
+        "generic_domain_language": 0.038461538461538464,
+        "conceptual_feedback": 0.5230769230769231,
+        "absence_personal_signals": 0.8547692307692307,
+        "repetition_patterns": 0.04530769230769231
+      },
+      "llm_minus_rule": {
+        "standardized_structure": 0.028205128205128216,
+        "predictable_criticism": 0.18717948717948718,
+        "excessive_balance": 0.2730769230769231,
+        "linguistic_homogeneity": 0.0020256410256409563,
+        "generic_domain_language": 0.19230769230769232,
+        "conceptual_feedback": -0.11666666666666664,
+        "absence_personal_signals": -0.6227179487179486,
+        "repetition_patterns": 0.10725641025641026
+      },
+      "llm_minus_rule_mean": 0.0063333333333333575
+    }
+  },
+  "n_train": 5440,
+  "n_test": 2332
+}

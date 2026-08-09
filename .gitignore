@@ -1,0 +1,62 @@
+# Virtual environment
+.venv/
+
+# Claude Code
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Heavy data (not needed for deployment)
+data/PeerRead/
+data/gen_review_data/
+data/gen_review.zip
+data/ai_reviews_cache.csv
+
+# Intermediate data files
+data/*_checkpoint*.json
+data/*_checkpoint*.csv
+data/adversarial_*.csv
+data/adversarial_features.csv
+data/dataset_adversarial.csv
+data/dataset_combined.csv
+data/features_cache_adversarial.csv
+data/genreview_scored.csv
+data/X_test.npy
+data/y_test.npy
+
+# Figures and local-only outputs
+outputs/figures/
+outputs/combined_comparison.json
+outputs/research_results.docx
+outputs/rag_evaluation.json
+outputs/classifier_results.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reference documents (not code)
+*.docx
+*.pdf
+
+# Environment
+.env
+
+# One-off scripts (generation, scoring, testing)
+src/test_*.py
+src/rescore_*.py
+src/score_*.py
+src/gen_adversarial_*.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.agents/

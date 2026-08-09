@@ -1,0 +1,116 @@
+{
+  "experiment": "E2_offtheshelf_detectors",
+  "n_test": 2332,
+  "our_framework_reference": {
+    "accuracy": 0.9961,
+    "auc_roc": 0.9996,
+    "f1": 0.9925,
+    "fpr": 0.0023
+  },
+  "detector_results": {
+    "roberta_openai": {
+      "accuracy": 0.6740994854202401,
+      "precision": 0.07446808510638298,
+      "recall": 0.023333333333333334,
+      "f1": 0.03553299492385787,
+      "auc_roc": 0.3554623749037721,
+      "confusion_matrix": [
+        [
+          1558,
+          174
+        ],
+        [
+          586,
+          14
+        ]
+      ],
+      "fpr": 0.10046189376443418,
+      "fnr": 0.9766666666666667,
+      "n": 2332,
+      "per_subset": {
+        "peerread_iclr_2017": {
+          "n": 1636,
+          "accuracy": 0.8948655256723717,
+          "errors": 172
+        },
+        "adversarial_gpt": {
+          "n": 152,
+          "accuracy": 0.0,
+          "errors": 152
+        },
+        "genreview_ai_neutral": {
+          "n": 295,
+          "accuracy": 0.04745762711864407,
+          "errors": 281
+        },
+        "adversarial_bedrock_claude": {
+          "n": 153,
+          "accuracy": 0.0,
+          "errors": 153
+        },
+        "peerread_acl_2017": {
+          "n": 82,
+          "accuracy": 0.975609756097561,
+          "errors": 2
+        },
+        "peerread_conll_2016": {
+          "n": 14,
+          "accuracy": 1.0,
+          "errors": 0
+        }
+      }
+    },
+    "chatgpt_detector_roberta": {
+      "accuracy": 0.7332761578044596,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "auc_roc": 0.524999518860662,
+      "confusion_matrix": [
+        [
+          1710,
+          22
+        ],
+        [
+          600,
+          0
+        ]
+      ],
+      "fpr": 0.012702078521939953,
+      "fnr": 1.0,
+      "n": 2332,
+      "per_subset": {
+        "peerread_iclr_2017": {
+          "n": 1636,
+          "accuracy": 0.9865525672371638,
+          "errors": 22
+        },
+        "adversarial_gpt": {
+          "n": 152,
+          "accuracy": 0.0,
+          "errors": 152
+        },
+        "genreview_ai_neutral": {
+          "n": 295,
+          "accuracy": 0.0,
+          "errors": 295
+        },
+        "adversarial_bedrock_claude": {
+          "n": 153,
+          "accuracy": 0.0,
+          "errors": 153
+        },
+        "peerread_acl_2017": {
+          "n": 82,
+          "accuracy": 1.0,
+          "errors": 0
+        },
+        "peerread_conll_2016": {
+          "n": 14,
+          "accuracy": 1.0,
+          "errors": 0
+        }
+      }
+    }
+  }
+}
