@@ -1,0 +1,225 @@
+{
+  "length_stats": {
+    "0": {
+      "count": 1634.0,
+      "mean": 313.6933904528764,
+      "std": 204.74583199344406,
+      "min": 11.0,
+      "25%": 169.25,
+      "50%": 266.5,
+      "75%": 404.0,
+      "max": 1683.0
+    },
+    "1": {
+      "count": 2000.0,
+      "mean": 663.2005,
+      "std": 228.27596513404328,
+      "min": 49.0,
+      "25%": 445.0,
+      "50%": 497.5,
+      "75%": 893.0,
+      "max": 1049.0
+    }
+  },
+  "markers_only": {
+    "accuracy": 0.9911942762795817,
+    "auc_roc": 0.9994563953488372,
+    "f1": 0.9920119820269596,
+    "fpr": 0.011627906976744186,
+    "fnr": 0.0065,
+    "n": 3634,
+    "n_human": 1634,
+    "n_ai": 2000
+  },
+  "markers_plus_log_length": {
+    "accuracy": 0.99642267473858,
+    "auc_roc": 0.999876682986536,
+    "f1": 0.9967508122969257,
+    "fpr": 0.004283965728274173,
+    "fnr": 0.003,
+    "n": 3634,
+    "n_human": 1634,
+    "n_ai": 2000
+  },
+  "length_only": {
+    "accuracy": 0.8026967528893781,
+    "auc_roc": 0.8840325887392901,
+    "f1": 0.8215085884988798,
+    "fpr": 0.22460220318237453,
+    "fnr": 0.175,
+    "n": 3634,
+    "n_human": 1634,
+    "n_ai": 2000
+  },
+  "overlap_window": {
+    "words": [
+      404.0,
+      709.0499999999997
+    ],
+    "accuracy": 0.9830234438156831,
+    "auc_roc": 0.9979708336687326,
+    "f1": 0.988404196576477,
+    "fpr": 0.021341463414634148,
+    "fnr": 0.015401540154015401,
+    "n": 1237,
+    "n_human": 328,
+    "n_ai": 909
+  },
+  "nn_matched": {
+    "caliper_logw": 0.1,
+    "pairs": 419,
+    "smd_logw_before": 1.6534874111551205,
+    "smd_logw_after": 0.02810380399659888,
+    "median_words_ai": 456.0,
+    "median_words_human": 454.0,
+    "by_source": {
+      "adversarial_gpt": 184,
+      "adversarial_bedrock_claude": 139,
+      "genreview_ai_neutral": 96
+    },
+    "accuracy": 0.9904534606205251,
+    "auc_roc": 0.9990715477811131,
+    "f1": 0.9904534606205251,
+    "fpr": 0.00954653937947494,
+    "fnr": 0.00954653937947494,
+    "n": 838,
+    "n_human": 419,
+    "n_ai": 419
+  },
+  "extreme_groups": {
+    "human_words": [
+      464,
+      1683
+    ],
+    "ai_words": [
+      49,
+      797
+    ],
+    "ai_words_by_source": {
+      "adversarial_bedrock_claude": [
+        412,
+        453
+      ],
+      "adversarial_gpt": [
+        370,
+        404
+      ],
+      "genreview_ai_neutral": [
+        49,
+        797
+      ]
+    },
+    "recall_by_source": {
+      "genreview_ai_neutral": 0.97,
+      "adversarial_gpt": 0.99,
+      "adversarial_bedrock_claude": 0.99
+    },
+    "n": 600,
+    "accuracy": 0.98,
+    "f1": 0.9800664451827242,
+    "fpr": 0.023333333333333334,
+    "fnr": 0.016666666666666666,
+    "auc_roc": 0.9983666666666667
+  },
+  "truncation_by_source": {
+    "adversarial_bedrock_claude|<=3000": {
+      "n": 209,
+      "errors": 3,
+      "error_rate": 0.014354066985645933
+    },
+    "adversarial_bedrock_claude|>3000": {
+      "n": 291,
+      "errors": 4,
+      "error_rate": 0.013745704467353952
+    },
+    "adversarial_gpt|<=3000": {
+      "n": 497,
+      "errors": 5,
+      "error_rate": 0.01006036217303823
+    },
+    "adversarial_gpt|>3000": {
+      "n": 3,
+      "errors": 0,
+      "error_rate": 0.0
+    },
+    "genreview_ai_neutral|<=3000": {
+      "n": 2,
+      "errors": 0,
+      "error_rate": 0.0
+    },
+    "genreview_ai_neutral|>3000": {
+      "n": 998,
+      "errors": 2,
+      "error_rate": 0.002004008016032064
+    },
+    "peerread_acl_2017|<=3000": {
+      "n": 185,
+      "errors": 2,
+      "error_rate": 0.010810810810810811
+    },
+    "peerread_acl_2017|>3000": {
+      "n": 90,
+      "errors": 2,
+      "error_rate": 0.022222222222222223
+    },
+    "peerread_conll_2016|<=3000": {
+      "n": 26,
+      "errors": 1,
+      "error_rate": 0.038461538461538464
+    },
+    "peerread_conll_2016|>3000": {
+      "n": 13,
+      "errors": 1,
+      "error_rate": 0.07692307692307693
+    },
+    "peerread_iclr_2017|<=3000": {
+      "n": 1155,
+      "errors": 10,
+      "error_rate": 0.008658008658008658
+    },
+    "peerread_iclr_2017|>3000": {
+      "n": 165,
+      "errors": 3,
+      "error_rate": 0.01818181818181818
+    }
+  },
+  "share_truncated_by_source": {
+    "adversarial_bedrock_claude": 0.582,
+    "adversarial_gpt": 0.006,
+    "genreview_ai_neutral": 0.998,
+    "peerread_acl_2017": 0.32727272727272727,
+    "peerread_conll_2016": 0.3333333333333333,
+    "peerread_iclr_2017": 0.125
+  },
+  "rulebased_full_text": {
+    "accuracy": 0.9741331865712713,
+    "auc_roc": 0.9964550183598532,
+    "f1": 0.9764646970455684,
+    "fpr": 0.02692778457772338,
+    "fnr": 0.025,
+    "n": 3634,
+    "n_human": 1634,
+    "n_ai": 2000
+  },
+  "rulebased_first_3000_chars": {
+    "accuracy": 0.9634012107870116,
+    "auc_roc": 0.990874694002448,
+    "f1": 0.966824644549763,
+    "fpr": 0.043451652386780906,
+    "fnr": 0.031,
+    "n": 3634,
+    "n_human": 1634,
+    "n_ai": 2000
+  },
+  "rulebased_prediction_agreement_full_vs_3000": 0.9749587231700605,
+  "rulebased_marker_change_truncated_reviews": {
+    "standardized_structure": 0.438076923076923,
+    "predictable_criticism": 0.04423076923076923,
+    "excessive_balance": 0.029673076923076927,
+    "linguistic_homogeneity": 0.04279294871794872,
+    "generic_domain_language": 0.05993589743589744,
+    "conceptual_feedback": 0.029487179487179487,
+    "absence_personal_signals": 0.010683333333333336,
+    "repetition_patterns": 0.07119423076923077
+  }
+}

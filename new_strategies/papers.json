@@ -1,0 +1,402 @@
+[
+ {
+  "paper_id": "777",
+  "title": "Semantic Noise Modeling for Better Representation Learning"
+ },
+ {
+  "paper_id": "468",
+  "title": "Towards the Limit of Network Quantization"
+ },
+ {
+  "paper_id": "594",
+  "title": "Low-rank passthrough neural networks"
+ },
+ {
+  "paper_id": "485",
+  "title": "Efficient Representation of Low-Dimensional Manifolds using Deep Networks"
+ },
+ {
+  "paper_id": "403",
+  "title": "Lie-Access Neural Turing Machines"
+ },
+ {
+  "paper_id": "745",
+  "title": "Parallel Stochastic Gradient Descent with Sound Combiners"
+ },
+ {
+  "paper_id": "317",
+  "title": "Amortised MAP Inference for Image Super-resolution"
+ },
+ {
+  "paper_id": "655",
+  "title": "Distributed Transfer Learning for Deep Convolutional Neural Networks by Basic Probability Assignment"
+ },
+ {
+  "paper_id": "703",
+  "title": "Tartan: Accelerating Fully-Connected and Convolutional Layers in Deep Learning Networks by Exploiting Numerical Precision Variability"
+ },
+ {
+  "paper_id": "691",
+  "title": "Playing SNES in the Retro Learning Environment"
+ },
+ {
+  "paper_id": "384",
+  "title": "Machine Comprehension Using Match-LSTM and Answer Pointer"
+ },
+ {
+  "paper_id": "370",
+  "title": "DSD: Dense-Sparse-Dense Training for Deep Neural Networks"
+ },
+ {
+  "paper_id": "603",
+  "title": "Neural Code Completion"
+ },
+ {
+  "paper_id": "463",
+  "title": "Training deep neural-networks using a noise adaptation layer"
+ },
+ {
+  "paper_id": "489",
+  "title": "Fine-grained Analysis of Sentence Embeddings Using Auxiliary Prediction Tasks"
+ },
+ {
+  "paper_id": "339",
+  "title": "Improving Neural Language Models with a Continuous Cache"
+ },
+ {
+  "paper_id": "356",
+  "title": "Neuro-Symbolic Program Synthesis"
+ },
+ {
+  "paper_id": "755",
+  "title": "Demystifying ResNet"
+ },
+ {
+  "paper_id": "636",
+  "title": "Adjusting for Dropout Variance in Batch Normalization and Weight Initialization"
+ },
+ {
+  "paper_id": "406",
+  "title": "EPOpt: Learning Robust Neural Network Policies Using Model Ensembles"
+ },
+ {
+  "paper_id": "306",
+  "title": "Optimization as a Model for Few-Shot Learning"
+ },
+ {
+  "paper_id": "513",
+  "title": "Generalizable Features From Unsupervised Learning"
+ },
+ {
+  "paper_id": "734",
+  "title": "Deep Variational Canonical Correlation Analysis"
+ },
+ {
+  "paper_id": "483",
+  "title": "Recurrent Mixture Density Network for Spatiotemporal Visual Attention"
+ },
+ {
+  "paper_id": "452",
+  "title": "Learning to Repeat: Fine Grained Action Repetition for Deep Reinforcement Learning"
+ },
+ {
+  "paper_id": "653",
+  "title": "Inefficiency of stochastic gradient descent with larger mini-batches (and more learners)"
+ },
+ {
+  "paper_id": "606",
+  "title": "Learning Approximate Distribution-Sensitive Data Structures"
+ },
+ {
+  "paper_id": "588",
+  "title": "Semi-Supervised Detection of Extreme Weather Events in Large Climate Datasets"
+ },
+ {
+  "paper_id": "484",
+  "title": "Inductive Bias of Deep Convolutional Networks through Pooling Geometry"
+ },
+ {
+  "paper_id": "443",
+  "title": "The Neural Noisy Channel"
+ },
+ {
+  "paper_id": "548",
+  "title": "Charged Point Normalization: An Efficient Solution to the Saddle Point Problem"
+ },
+ {
+  "paper_id": "709",
+  "title": "Unsupervised Pretraining for Sequence to Sequence Learning"
+ },
+ {
+  "paper_id": "738",
+  "title": "Training Long Short-Term Memory With Sparsified Stochastic Gradient Descent"
+ },
+ {
+  "paper_id": "580",
+  "title": "Intelligible Language Modeling with Input Switched Affine Networks"
+ },
+ {
+  "paper_id": "475",
+  "title": "Discrete Variational Autoencoders"
+ },
+ {
+  "paper_id": "479",
+  "title": "Reasoning with Memory Augmented Neural Networks for Language Comprehension"
+ },
+ {
+  "paper_id": "607",
+  "title": "Memory-augmented Attention Modelling for Videos"
+ },
+ {
+  "paper_id": "374",
+  "title": "Words or Characters? Fine-grained Gating for Reading Comprehension"
+ },
+ {
+  "paper_id": "526",
+  "title": "Neural Taylor Approximations: Convergence and Exploration in Rectifier Networks"
+ },
+ {
+  "paper_id": "427",
+  "title": "Visualizing Deep Neural Network Decisions: Prediction Difference Analysis"
+ },
+ {
+  "paper_id": "779",
+  "title": "Vocabulary Selection Strategies for Neural Machine Translation"
+ },
+ {
+  "paper_id": "481",
+  "title": "Adversarial Machine Learning at Scale"
+ },
+ {
+  "paper_id": "613",
+  "title": "Neural Causal Regularization under the Independence of Mechanisms Assumption"
+ },
+ {
+  "paper_id": "552",
+  "title": "Rotation Plane Doubly Orthogonal Recurrent Neural Networks"
+ },
+ {
+  "paper_id": "680",
+  "title": "Deep Character-Level Neural Machine Translation By Learning Morphology"
+ },
+ {
+  "paper_id": "354",
+  "title": "Snapshot Ensembles: Train 1, Get M for Free"
+ },
+ {
+  "paper_id": "351",
+  "title": "Diet Networks: Thin Parameters for Fat Genomics"
+ },
+ {
+  "paper_id": "608",
+  "title": "Taming the waves: sine as activation function in deep neural networks"
+ },
+ {
+  "paper_id": "358",
+  "title": "Towards a Neural Statistician"
+ },
+ {
+  "paper_id": "498",
+  "title": "Dropout with Expectation-linear Regularization"
+ },
+ {
+  "paper_id": "675",
+  "title": "Incremental Sequence Learning"
+ },
+ {
+  "paper_id": "685",
+  "title": "Opening the vocabulary of  neural language models with character-level word representations"
+ },
+ {
+  "paper_id": "564",
+  "title": "Higher Order Recurrent Neural Networks"
+ },
+ {
+  "paper_id": "457",
+  "title": "Incremental Network Quantization: Towards Lossless CNNs with Low-precision Weights"
+ },
+ {
+  "paper_id": "503",
+  "title": "Gated Multimodal Units for Information Fusion"
+ },
+ {
+  "paper_id": "308",
+  "title": "Towards Principled Methods for Training Generative Adversarial Networks"
+ },
+ {
+  "paper_id": "537",
+  "title": "RenderGAN: Generating Realistic Labeled Data"
+ },
+ {
+  "paper_id": "730",
+  "title": "A Way out of the Odyssey: Analyzing and Combining Recent Insights for LSTMs"
+ },
+ {
+  "paper_id": "634",
+  "title": "Exploring LOTS in Deep Neural Networks"
+ },
+ {
+  "paper_id": "686",
+  "title": "HFH: Homologically Functional Hashing for Compressing Deep Neural Networks"
+ },
+ {
+  "paper_id": "578",
+  "title": "Improving Invariance and Equivariance Properties of Convolutional Neural Networks"
+ },
+ {
+  "paper_id": "496",
+  "title": "Hierarchical Multiscale Recurrent Neural Networks"
+ },
+ {
+  "paper_id": "344",
+  "title": "Episodic Exploration for Deep Deterministic Policies for StarCraft Micromanagement"
+ },
+ {
+  "paper_id": "581",
+  "title": "Sequence generation with a physiologically plausible model of handwriting and Recurrent Mixture Density Networks"
+ },
+ {
+  "paper_id": "518",
+  "title": "Learning to Draw Samples: With Application to Amortized MLE for Generative Adversarial Learning"
+ },
+ {
+  "paper_id": "771",
+  "title": "Fuzzy paraphrases in learning word representations with a lexicon"
+ },
+ {
+  "paper_id": "662",
+  "title": "Dynamic Neural Turing Machine with Continuous and Discrete Addressing Schemes"
+ },
+ {
+  "paper_id": "768",
+  "title": "Training Group Orthogonal Neural Networks with Privileged Information"
+ },
+ {
+  "paper_id": "393",
+  "title": "Structured Attention Networks"
+ },
+ {
+  "paper_id": "632",
+  "title": "Gaussian Attention Model and Its Application to Knowledge Base Embedding and Question Answering"
+ },
+ {
+  "paper_id": "350",
+  "title": "Deep Predictive Coding Networks for Video Prediction and Unsupervised Learning"
+ },
+ {
+  "paper_id": "546",
+  "title": "Extrapolation and learning equations"
+ },
+ {
+  "paper_id": "365",
+  "title": "Training Compressed Fully-Connected Networks with a Density-Diversity Penalty"
+ },
+ {
+  "paper_id": "395",
+  "title": "Deep Probabilistic Programming"
+ },
+ {
+  "paper_id": "410",
+  "title": "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks"
+ },
+ {
+  "paper_id": "605",
+  "title": "Tree-Structured Variational Autoencoder"
+ },
+ {
+  "paper_id": "335",
+  "title": "An Information-Theoretic Framework for Fast and Robust Unsupervised Learning via Neural Population Infomax"
+ },
+ {
+  "paper_id": "612",
+  "title": "Transformation-based Models of Video Sequences"
+ },
+ {
+  "paper_id": "450",
+  "title": "Revisiting Classifier Two-Sample Tests"
+ },
+ {
+  "paper_id": "381",
+  "title": "Pruning Convolutional Neural Networks for Resource Efficient Inference"
+ },
+ {
+  "paper_id": "732",
+  "title": "Generative Paragraph Vector"
+ },
+ {
+  "paper_id": "688",
+  "title": "Efficient iterative policy optimization"
+ },
+ {
+  "paper_id": "368",
+  "title": "On the Quantitative Analysis of Decoder-Based Generative Models"
+ },
+ {
+  "paper_id": "714",
+  "title": "Unsupervised Deep Learning of State Representation Using Robotic Priors "
+ },
+ {
+  "paper_id": "559",
+  "title": "Prototypical Networks for Few-shot Learning"
+ },
+ {
+  "paper_id": "584",
+  "title": "A Joint Many-Task Model: Growing a Neural Network for Multiple NLP Tasks"
+ },
+ {
+  "paper_id": "432",
+  "title": "Combining policy gradient and Q-learning"
+ },
+ {
+  "paper_id": "696",
+  "title": "Emergent Predication Structure in Vector Representations of Neural Readers"
+ },
+ {
+  "paper_id": "341",
+  "title": "Third Person Imitation Learning"
+ },
+ {
+  "paper_id": "390",
+  "title": "Metacontrol for Adaptive Imagination-Based Optimization"
+ },
+ {
+  "paper_id": "624",
+  "title": "Local minima in training of deep networks"
+ },
+ {
+  "paper_id": "570",
+  "title": "CAN AI GENERATE LOVE ADVICE?: TOWARD NEURAL ANSWER GENERATION FOR NON-FACTOID QUESTIONS"
+ },
+ {
+  "paper_id": "550",
+  "title": "Revisiting Denoising Auto-Encoders"
+ },
+ {
+  "paper_id": "488",
+  "title": "Adversarial Training Methods for Semi-Supervised Text Classification"
+ },
+ {
+  "paper_id": "415",
+  "title": "Regularizing CNNs with Locally Constrained Decorrelations"
+ },
+ {
+  "paper_id": "394",
+  "title": "Zoneout: Regularizing RNNs by Randomly Preserving Hidden Activations"
+ },
+ {
+  "paper_id": "631",
+  "title": "Layer Recurrent Neural Networks"
+ },
+ {
+  "paper_id": "467",
+  "title": "Adversarial Feature Learning"
+ },
+ {
+  "paper_id": "316",
+  "title": "Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data"
+ },
+ {
+  "paper_id": "380",
+  "title": "Calibrating Energy-based Generative Adversarial Networks"
+ }
+]

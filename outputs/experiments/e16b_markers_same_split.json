@@ -1,0 +1,22 @@
+{
+  "hold_out_neutral_gpt4o": {
+    "recall_held_out": 0.0,
+    "fpr": 0.006097560975609756,
+    "auc_roc": 0.08889329268292685
+  },
+  "hold_out_adv_claude": {
+    "recall_held_out": 0.932,
+    "fpr": 0.0,
+    "auc_roc": 0.9995579268292684
+  },
+  "hold_out_adv_gpt54": {
+    "recall_held_out": 0.984,
+    "fpr": 0.009146341463414634,
+    "auc_roc": 0.9992987804878048
+  },
+  "train_neutral_only_test_both_adversarial": {
+    "recall_held_out": 0.0,
+    "fpr": 0.0,
+    "auc_roc": 0.6079435975609756
+  }
+}

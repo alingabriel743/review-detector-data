@@ -1,0 +1,1066 @@
+{
+  "ablation": {
+    "All 8 markers": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9911942762795817,
+        "precision": 0.9905284147557328,
+        "recall": 0.9935,
+        "f1": 0.9920119820269596,
+        "auc_roc": 0.9994563953488372,
+        "fpr": 0.011627906976744186,
+        "fnr": 0.0065
+      },
+      "fold_sd": {
+        "accuracy": 0.0033172885938249075,
+        "precision": 0.00588491693317182,
+        "recall": 0.002850438562747857,
+        "f1": 0.0029869719855511647,
+        "auc_roc": 0.00022614453200284042,
+        "fpr": 0.007307044608389935,
+        "fnr": 0.0028504385627478447
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.999,
+        "adversarial_bedrock_claude": 0.986,
+        "adversarial_gpt": 0.99
+      },
+      "classifier_ms_per_review": 0.0011960995815649227
+    },
+    "Without standardized_structure": {
+      "features": [
+        "predictable_criticism",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.988442487616951,
+        "precision": 0.9870646766169154,
+        "recall": 0.992,
+        "f1": 0.9895261845386534,
+        "auc_roc": 0.9992810587515298,
+        "fpr": 0.01591187270501836,
+        "fnr": 0.008
+      },
+      "fold_sd": {
+        "accuracy": 0.0018511076525292037,
+        "precision": 0.004670910015251192,
+        "recall": 0.0037080992435478423,
+        "f1": 0.0016619352783159428,
+        "auc_roc": 9.454158925787561e-05,
+        "fpr": 0.00588119853018585,
+        "fnr": 0.003708099243547832
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.999,
+        "adversarial_bedrock_claude": 0.982,
+        "adversarial_gpt": 0.988
+      },
+      "classifier_ms_per_review": 0.001186559804042224
+    },
+    "Without predictable_criticism": {
+      "features": [
+        "standardized_structure",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9821133736929004,
+        "precision": 0.9811039283938339,
+        "recall": 0.9865,
+        "f1": 0.9837945649463974,
+        "auc_roc": 0.9971225520195839,
+        "fpr": 0.023255813953488372,
+        "fnr": 0.0135
+      },
+      "fold_sd": {
+        "accuracy": 0.005329074972614975,
+        "precision": 0.007439145736058193,
+        "recall": 0.00575543221661067,
+        "f1": 0.004813515765699355,
+        "auc_roc": 0.0018717602304209756,
+        "fpr": 0.009344495954625784,
+        "fnr": 0.005755432216610669
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.999,
+        "adversarial_bedrock_claude": 0.96,
+        "adversarial_gpt": 0.988
+      },
+      "classifier_ms_per_review": 0.0013199988004265085
+    },
+    "Without excessive_balance": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9865162355531095,
+        "precision": 0.9860488290981565,
+        "recall": 0.9895,
+        "f1": 0.9877714000499127,
+        "auc_roc": 0.9989007037943697,
+        "fpr": 0.017135862913096694,
+        "fnr": 0.0105
+      },
+      "fold_sd": {
+        "accuracy": 0.004063878617418275,
+        "precision": 0.006089043412743079,
+        "recall": 0.005419870847169728,
+        "f1": 0.003672433250352666,
+        "auc_roc": 0.0007206407451476306,
+        "fpr": 0.007673005202696247,
+        "fnr": 0.0054198708471697
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.997,
+        "adversarial_bedrock_claude": 0.98,
+        "adversarial_gpt": 0.984
+      },
+      "classifier_ms_per_review": 0.001152758484006125
+    },
+    "Without linguistic_homogeneity": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "excessive_balance",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9845899834892681,
+        "precision": 0.986,
+        "recall": 0.986,
+        "f1": 0.986,
+        "auc_roc": 0.9992659118727051,
+        "fpr": 0.017135862913096694,
+        "fnr": 0.014
+      },
+      "fold_sd": {
+        "accuracy": 0.006843518091861794,
+        "precision": 0.010191292374996464,
+        "recall": 0.006020797289396144,
+        "f1": 0.006162614841725071,
+        "auc_roc": 0.0003589533682300779,
+        "fpr": 0.012725212294856231,
+        "fnr": 0.006020797289396148
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.997,
+        "adversarial_bedrock_claude": 0.97,
+        "adversarial_gpt": 0.98
+      },
+      "classifier_ms_per_review": 0.0013706773308341032
+    },
+    "Without generic_domain_language": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "conceptual_feedback",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9903687396807925,
+        "precision": 0.9905142286570144,
+        "recall": 0.992,
+        "f1": 0.9912565575818136,
+        "auc_roc": 0.9993619951040392,
+        "fpr": 0.011627906976744186,
+        "fnr": 0.008
+      },
+      "fold_sd": {
+        "accuracy": 0.00389356692188276,
+        "precision": 0.005911694558681283,
+        "recall": 0.003259601202601353,
+        "f1": 0.00351352469028092,
+        "auc_roc": 0.00027372766497443454,
+        "fpr": 0.007307044608389935,
+        "fnr": 0.0032596012026013246
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.986,
+        "adversarial_gpt": 0.986
+      },
+      "classifier_ms_per_review": 0.0011538020573478513
+    },
+    "Without conceptual_feedback": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "absence_personal_signals",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9889928453494772,
+        "precision": 0.9890219560878244,
+        "recall": 0.991,
+        "f1": 0.99000999000999,
+        "auc_roc": 0.9983489902080784,
+        "fpr": 0.01346389228886169,
+        "fnr": 0.009
+      },
+      "fold_sd": {
+        "accuracy": 0.003506897550835127,
+        "precision": 0.00508066482440442,
+        "recall": 0.00575543221661067,
+        "f1": 0.0031922624714958965,
+        "auc_roc": 0.001584468563867254,
+        "fpr": 0.006336680134668999,
+        "fnr": 0.005755432216610669
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.999,
+        "adversarial_bedrock_claude": 0.976,
+        "adversarial_gpt": 0.99
+      },
+      "classifier_ms_per_review": 0.0011963980199628697
+    },
+    "Without absence_personal_signals": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.9837644468904788,
+        "precision": 0.9869543401906673,
+        "recall": 0.9835,
+        "f1": 0.9852241422489356,
+        "auc_roc": 0.9991672276621786,
+        "fpr": 0.01591187270501836,
+        "fnr": 0.0165
+      },
+      "fold_sd": {
+        "accuracy": 0.0039359084838635015,
+        "precision": 0.00636339647977464,
+        "recall": 0.006020797289396162,
+        "f1": 0.003581785359524731,
+        "auc_roc": 0.00038094917473792834,
+        "fpr": 0.00790990967864315,
+        "fnr": 0.006020797289396148
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.958,
+        "adversarial_gpt": 0.98
+      },
+      "classifier_ms_per_review": 0.0012175865055163875
+    },
+    "Without repetition_patterns": {
+      "features": [
+        "standardized_structure",
+        "predictable_criticism",
+        "excessive_balance",
+        "linguistic_homogeneity",
+        "generic_domain_language",
+        "conceptual_feedback",
+        "absence_personal_signals"
+      ],
+      "pooled": {
+        "accuracy": 0.9906439185470556,
+        "precision": 0.9895418326693227,
+        "recall": 0.9935,
+        "f1": 0.9915169660678643,
+        "auc_roc": 0.9993951958384333,
+        "fpr": 0.012851897184822521,
+        "fnr": 0.0065
+      },
+      "fold_sd": {
+        "accuracy": 0.0035640639706938856,
+        "precision": 0.006358003042952018,
+        "recall": 0.002850438562747857,
+        "f1": 0.003204585337670775,
+        "auc_roc": 0.00017533746999534046,
+        "fpr": 0.007919356900522256,
+        "fnr": 0.0028504385627478447
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.999,
+        "adversarial_bedrock_claude": 0.986,
+        "adversarial_gpt": 0.99
+      },
+      "classifier_ms_per_review": 0.001140559285911939
+    },
+    "Only standardized_structure": {
+      "features": [
+        "standardized_structure"
+      ],
+      "pooled": {
+        "accuracy": 0.8010456796917996,
+        "precision": 0.804482594182165,
+        "recall": 0.8435,
+        "f1": 0.8235294117647058,
+        "auc_roc": 0.8753687270501836,
+        "fpr": 0.25091799265605874,
+        "fnr": 0.1565
+      },
+      "fold_sd": {
+        "accuracy": 0.01660609177280921,
+        "precision": 0.013456638286406713,
+        "recall": 0.022885584982691592,
+        "f1": 0.0158247397478045,
+        "auc_roc": 0.014365721465542939,
+        "fpr": 0.019108017864750578,
+        "fnr": 0.02288558498269162
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.982,
+        "adversarial_bedrock_claude": 0.462,
+        "adversarial_gpt": 0.948
+      },
+      "classifier_ms_per_review": 0.0008249633069558661
+    },
+    "Only predictable_criticism": {
+      "features": [
+        "predictable_criticism"
+      ],
+      "pooled": {
+        "accuracy": 0.7457347275729224,
+        "precision": 0.8032694475760992,
+        "recall": 0.7125,
+        "f1": 0.7551669316375199,
+        "auc_roc": 0.8403829559363525,
+        "fpr": 0.21358629130966952,
+        "fnr": 0.2875
+      },
+      "fold_sd": {
+        "accuracy": 0.01562795814863638,
+        "precision": 0.01303680195070891,
+        "recall": 0.02200852107707377,
+        "f1": 0.0167349668393341,
+        "auc_roc": 0.010561895634412793,
+        "fpr": 0.01435061415802815,
+        "fnr": 0.022008521077073753
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.966,
+        "adversarial_bedrock_claude": 0.452,
+        "adversarial_gpt": 0.466
+      },
+      "classifier_ms_per_review": 0.0010881836674225874
+    },
+    "Only excessive_balance": {
+      "features": [
+        "excessive_balance"
+      ],
+      "pooled": {
+        "accuracy": 0.7435332966428179,
+        "precision": 0.8755274261603375,
+        "recall": 0.6225,
+        "f1": 0.7276446522501461,
+        "auc_roc": 0.867780752753978,
+        "fpr": 0.10832313341493269,
+        "fnr": 0.3775
+      },
+      "fold_sd": {
+        "accuracy": 0.009931815938193384,
+        "precision": 0.08442598451089481,
+        "recall": 0.08782084035125148,
+        "f1": 0.021581233547605695,
+        "auc_roc": 0.015025839775010258,
+        "fpr": 0.12292783374872299,
+        "fnr": 0.08782084035125148
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.958,
+        "adversarial_bedrock_claude": 0.266,
+        "adversarial_gpt": 0.308
+      },
+      "classifier_ms_per_review": 0.0011609225489309875
+    },
+    "Only linguistic_homogeneity": {
+      "features": [
+        "linguistic_homogeneity"
+      ],
+      "pooled": {
+        "accuracy": 0.9223995597138139,
+        "precision": 0.8855475763016158,
+        "recall": 0.9865,
+        "f1": 0.9333017975402081,
+        "auc_roc": 0.9693812729498165,
+        "fpr": 0.15605875152998777,
+        "fnr": 0.0135
+      },
+      "fold_sd": {
+        "accuracy": 0.005934090269734083,
+        "precision": 0.007523156931940657,
+        "recall": 0.006020797289396143,
+        "f1": 0.004975245238507852,
+        "auc_roc": 0.002515348390185497,
+        "fpr": 0.011530233613510594,
+        "fnr": 0.006020797289396147
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.966,
+        "adversarial_gpt": 0.984
+      },
+      "classifier_ms_per_review": 0.0009434275897030129
+    },
+    "Only generic_domain_language": {
+      "features": [
+        "generic_domain_language"
+      ],
+      "pooled": {
+        "accuracy": 0.8902036323610347,
+        "precision": 0.9224274406332453,
+        "recall": 0.874,
+        "f1": 0.8975609756097561,
+        "auc_roc": 0.945906670746634,
+        "fpr": 0.08996328029375765,
+        "fnr": 0.126
+      },
+      "fold_sd": {
+        "accuracy": 0.009976578810709177,
+        "precision": 0.008466565905776659,
+        "recall": 0.018758331482304057,
+        "f1": 0.010084307861614588,
+        "auc_roc": 0.00515762871503482,
+        "fpr": 0.010856187691431459,
+        "fnr": 0.01875833148230407
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.995,
+        "adversarial_bedrock_claude": 0.642,
+        "adversarial_gpt": 0.864
+      },
+      "classifier_ms_per_review": 0.0009104640499356033
+    },
+    "Only conceptual_feedback": {
+      "features": [
+        "conceptual_feedback"
+      ],
+      "pooled": {
+        "accuracy": 0.7980187121629059,
+        "precision": 0.7955182072829131,
+        "recall": 0.852,
+        "f1": 0.8227909222597779,
+        "auc_roc": 0.8805301407588738,
+        "fpr": 0.26805385556915545,
+        "fnr": 0.148
+      },
+      "fold_sd": {
+        "accuracy": 0.0199060561416265,
+        "precision": 0.021864445382724074,
+        "recall": 0.021679483388678818,
+        "f1": 0.017088488688371723,
+        "auc_roc": 0.01834191672600635,
+        "fpr": 0.033792100894093555,
+        "fnr": 0.021679483388678797
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.91,
+        "adversarial_bedrock_claude": 0.79,
+        "adversarial_gpt": 0.798
+      },
+      "classifier_ms_per_review": 0.0013584668564071481
+    },
+    "Only absence_personal_signals": {
+      "features": [
+        "absence_personal_signals"
+      ],
+      "pooled": {
+        "accuracy": 0.9452394056136488,
+        "precision": 0.9144040497008744,
+        "recall": 0.9935,
+        "f1": 0.9523124850227654,
+        "auc_roc": 0.9721213280293757,
+        "fpr": 0.11383108935128519,
+        "fnr": 0.0065
+      },
+      "fold_sd": {
+        "accuracy": 0.013221935837624283,
+        "precision": 0.021391610746091142,
+        "recall": 0.004873397172404469,
+        "f1": 0.010906308081257718,
+        "auc_roc": 0.007070009483329412,
+        "fpr": 0.0314765103393487,
+        "fnr": 0.004873397172404482
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.989,
+        "adversarial_bedrock_claude": 0.996,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 0.0009050858799054456
+    },
+    "Only repetition_patterns": {
+      "features": [
+        "repetition_patterns"
+      ],
+      "pooled": {
+        "accuracy": 0.8381948266373143,
+        "precision": 0.7927031509121062,
+        "recall": 0.956,
+        "f1": 0.8667271078875793,
+        "auc_roc": 0.9147516829865361,
+        "fpr": 0.30599755201958384,
+        "fnr": 0.044
+      },
+      "fold_sd": {
+        "accuracy": 0.014632211782098888,
+        "precision": 0.019814976512135166,
+        "recall": 0.009778803607803992,
+        "f1": 0.01003259223544078,
+        "auc_roc": 0.009460217840112837,
+        "fpr": 0.03856826554791197,
+        "fnr": 0.009778803607803971
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.99,
+        "adversarial_bedrock_claude": 0.868,
+        "adversarial_gpt": 0.976
+      },
+      "classifier_ms_per_review": 0.0010195263058160385
+    },
+    "Top-2 markers by univariate AUC (selected within training folds)": {
+      "features": "top-2",
+      "pooled": {
+        "accuracy": 0.8161805173362686,
+        "precision": 0.8527542372881356,
+        "recall": 0.805,
+        "f1": 0.8281893004115226,
+        "auc_roc": 0.918560740514076,
+        "fpr": 0.1701346389228886,
+        "fnr": 0.195
+      },
+      "fold_sd": {
+        "accuracy": 0.01677631747148609,
+        "precision": 0.0387297308864867,
+        "recall": 0.05592964330299272,
+        "f1": 0.01982152300243402,
+        "auc_roc": 0.01133516050708976,
+        "fpr": 0.06365988713549016,
+        "fnr": 0.05592964330299273
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.962,
+        "adversarial_bedrock_claude": 0.622,
+        "adversarial_gpt": 0.674
+      },
+      "classifier_ms_per_review": 0.0016464755435237927,
+      "selected_per_fold": [
+        [
+          "excessive_balance",
+          "predictable_criticism"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism"
+        ]
+      ]
+    },
+    "Top-4 markers by univariate AUC (selected within training folds)": {
+      "features": "top-4",
+      "pooled": {
+        "accuracy": 0.9400110071546505,
+        "precision": 0.9359099804305284,
+        "recall": 0.9565,
+        "f1": 0.9460929772502473,
+        "auc_roc": 0.9853633720930233,
+        "fpr": 0.08017135862913097,
+        "fnr": 0.0435
+      },
+      "fold_sd": {
+        "accuracy": 0.012816150855441674,
+        "precision": 0.020180407230219778,
+        "recall": 0.013874436925511621,
+        "f1": 0.011197509750899505,
+        "auc_roc": 0.004177906798340736,
+        "fpr": 0.026840563314379985,
+        "fnr": 0.013874436925511609
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.996,
+        "adversarial_bedrock_claude": 0.882,
+        "adversarial_gpt": 0.952
+      },
+      "classifier_ms_per_review": 0.0016067237795695014,
+      "selected_per_fold": [
+        [
+          "excessive_balance",
+          "predictable_criticism",
+          "repetition_patterns",
+          "standardized_structure"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism",
+          "repetition_patterns",
+          "standardized_structure"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism",
+          "repetition_patterns",
+          "conceptual_feedback"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism",
+          "repetition_patterns",
+          "conceptual_feedback"
+        ],
+        [
+          "excessive_balance",
+          "predictable_criticism",
+          "repetition_patterns",
+          "conceptual_feedback"
+        ]
+      ]
+    },
+    "Top-2 markers by XGBoost gain (selected within training folds)": {
+      "features": "top-2-gain",
+      "pooled": {
+        "accuracy": 0.96505228398459,
+        "precision": 0.9526341227646206,
+        "recall": 0.9855,
+        "f1": 0.9687884000983042,
+        "auc_roc": 0.9878209914320686,
+        "fpr": 0.05997552019583843,
+        "fnr": 0.0145
+      },
+      "fold_sd": {
+        "accuracy": 0.005284950198580532,
+        "precision": 0.005817842865886987,
+        "recall": 0.005968668193156657,
+        "f1": 0.0047082041716645425,
+        "auc_roc": 0.0013353471948507353,
+        "fpr": 0.007649196511908137,
+        "fnr": 0.0059686681931566616
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.962,
+        "adversarial_gpt": 0.984
+      },
+      "classifier_ms_per_review": 0.0010912334028760613,
+      "selected_per_fold": [
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity"
+        ]
+      ]
+    },
+    "Top-4 markers by XGBoost gain (selected within training folds)": {
+      "features": "top-4-gain",
+      "pooled": {
+        "accuracy": 0.980462300495322,
+        "precision": 0.9753573188762937,
+        "recall": 0.9895,
+        "f1": 0.9823777612310747,
+        "auc_roc": 0.9937163402692779,
+        "fpr": 0.030599755201958383,
+        "fnr": 0.0105
+      },
+      "fold_sd": {
+        "accuracy": 0.005867852137016461,
+        "precision": 0.005749417269367589,
+        "recall": 0.0059686681931566754,
+        "f1": 0.0053072680245301925,
+        "auc_roc": 0.002761042894679351,
+        "fpr": 0.007183029184317493,
+        "fnr": 0.0059686681931566616
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.972,
+        "adversarial_gpt": 0.99
+      },
+      "classifier_ms_per_review": 0.0013523209987676727,
+      "selected_per_fold": [
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity",
+          "conceptual_feedback",
+          "standardized_structure"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity",
+          "conceptual_feedback",
+          "generic_domain_language"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity",
+          "conceptual_feedback",
+          "standardized_structure"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity",
+          "conceptual_feedback",
+          "standardized_structure"
+        ],
+        [
+          "absence_personal_signals",
+          "linguistic_homogeneity",
+          "conceptual_feedback",
+          "standardized_structure"
+        ]
+      ]
+    },
+    "8 markers + log length": {
+      "pooled": {
+        "accuracy": 0.99642267473858,
+        "precision": 0.9965017491254373,
+        "recall": 0.997,
+        "f1": 0.9967508122969257,
+        "auc_roc": 0.999876682986536,
+        "fpr": 0.004283965728274173,
+        "fnr": 0.003
+      },
+      "fold_sd": {
+        "accuracy": 0.002501879114612113,
+        "precision": 0.0028395840866093235,
+        "recall": 0.0027386127875258176,
+        "f1": 0.0022709301164947587,
+        "auc_roc": 0.0001368157310485227,
+        "fpr": 0.0034892524371807282,
+        "fnr": 0.0027386127875258306
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.996,
+        "adversarial_gpt": 0.996
+      },
+      "classifier_ms_per_review": 0.0008719266701364622
+    }
+  },
+  "baselines": {
+    "Length only (LR)": {
+      "pooled": {
+        "accuracy": 0.8026967528893781,
+        "precision": 0.8180466038671294,
+        "recall": 0.825,
+        "f1": 0.8215085884988798,
+        "auc_roc": 0.8840325887392901,
+        "fpr": 0.22460220318237453,
+        "fnr": 0.175
+      },
+      "fold_sd": {
+        "accuracy": 0.014542778917059622,
+        "precision": 0.01737064976924443,
+        "recall": 0.030567548151593692,
+        "f1": 0.014741405892851035,
+        "auc_roc": 0.01248118548598468,
+        "fpr": 0.02896919009618127,
+        "fnr": 0.03056754815159371
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 0.996,
+        "adversarial_gpt": 0.308
+      },
+      "classifier_ms_per_review": 0.00018035661353307827
+    },
+    "Stylometric (41 features) + XGBoost [raw]": {
+      "pooled": {
+        "accuracy": 0.9991744634012107,
+        "precision": 0.9994997498749375,
+        "recall": 0.999,
+        "f1": 0.9992498124531133,
+        "auc_roc": 0.9999810281517747,
+        "fpr": 0.0006119951040391676,
+        "fnr": 0.001
+      },
+      "fold_sd": {
+        "accuracy": 0.0007537473529934943,
+        "precision": 0.0011152458740647131,
+        "recall": 0.001369306393762886,
+        "f1": 0.0006849407274046634,
+        "auc_roc": 2.5585241367936488e-05,
+        "fpr": 0.0013676256743117982,
+        "fnr": 0.0013693063937629153
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 1.0,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 0.0009539067626294686,
+      "feature_ms_per_review": 0.47376819621785926
+    },
+    "Rule-based markers + XGBoost [raw]": {
+      "pooled": {
+        "accuracy": 0.9741331865712713,
+        "precision": 0.9779338014042126,
+        "recall": 0.975,
+        "f1": 0.9764646970455684,
+        "auc_roc": 0.9964550183598532,
+        "fpr": 0.02692778457772338,
+        "fnr": 0.025
+      },
+      "fold_sd": {
+        "accuracy": 0.002646842032101862,
+        "precision": 0.007894335985831393,
+        "recall": 0.007288689868556651,
+        "f1": 0.002389933715667744,
+        "auc_roc": 0.0011869568061428015,
+        "fpr": 0.009998786265967535,
+        "fnr": 0.007288689868556625
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.994,
+        "adversarial_bedrock_claude": 0.946,
+        "adversarial_gpt": 0.966
+      },
+      "classifier_ms_per_review": 0.0015405773241062642,
+      "feature_ms_per_review": 0.4136237504455862
+    },
+    "TF-IDF word 1-2-grams + LR [raw]": {
+      "pooled": {
+        "accuracy": 0.9994496422674739,
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1": 0.9994997498749375,
+        "auc_roc": 0.9999941860465117,
+        "fpr": 0.0,
+        "fnr": 0.001
+      },
+      "fold_sd": {
+        "accuracy": 0.000753920210787444,
+        "precision": 0.0,
+        "recall": 0.001369306393762886,
+        "f1": 0.0006855100844870925,
+        "auc_roc": 8.387824080040536e-06,
+        "fpr": 0.0,
+        "fnr": 0.0013693063937629153
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 1.0,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 0.22958574153331196,
+      "feature_ms_per_review": 0.0
+    },
+    "TF-IDF char 3-5-grams + LR [raw]": {
+      "pooled": {
+        "accuracy": 0.9994496422674739,
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1": 0.9994997498749375,
+        "auc_roc": 0.9995257037943697,
+        "fpr": 0.0,
+        "fnr": 0.001
+      },
+      "fold_sd": {
+        "accuracy": 0.000753920210787444,
+        "precision": 0.0,
+        "recall": 0.001369306393762886,
+        "f1": 0.0006855100844870925,
+        "auc_roc": 0.000617784588140724,
+        "fpr": 0.0,
+        "fnr": 0.0013693063937629153
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 1.0,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 1.3078094039001615,
+      "feature_ms_per_review": 0.0
+    },
+    "Stylometric (41 features) + XGBoost [normalized]": {
+      "pooled": {
+        "accuracy": 0.9983489268024216,
+        "precision": 0.998001998001998,
+        "recall": 0.999,
+        "f1": 0.9985007496251874,
+        "auc_roc": 0.9998883108935128,
+        "fpr": 0.0024479804161566705,
+        "fnr": 0.001
+      },
+      "fold_sd": {
+        "accuracy": 0.0006149380937963398,
+        "precision": 0.0020819879353360365,
+        "recall": 0.001369306393762886,
+        "f1": 0.0005562302008361101,
+        "auc_roc": 0.00018556693152883155,
+        "fpr": 0.002558593353315216,
+        "fnr": 0.0013693063937629153
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 1.0,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 0.0009671737525528055,
+      "feature_ms_per_review": 0.4681274421711954
+    },
+    "Rule-based markers + XGBoost [normalized]": {
+      "pooled": {
+        "accuracy": 0.9746835443037974,
+        "precision": 0.9779559118236473,
+        "recall": 0.976,
+        "f1": 0.9769769769769769,
+        "auc_roc": 0.9965550795593635,
+        "fpr": 0.02692778457772338,
+        "fnr": 0.024
+      },
+      "fold_sd": {
+        "accuracy": 0.004199760962357733,
+        "precision": 0.007180116316917277,
+        "recall": 0.007202430145443978,
+        "f1": 0.0038299002030374647,
+        "auc_roc": 0.0012902899144867112,
+        "fpr": 0.009029744292774726,
+        "fnr": 0.007202430145443967
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.994,
+        "adversarial_bedrock_claude": 0.948,
+        "adversarial_gpt": 0.968
+      },
+      "classifier_ms_per_review": 0.0015622480010258081,
+      "feature_ms_per_review": 0.38947513079435764
+    },
+    "TF-IDF word 1-2-grams + LR [normalized]": {
+      "pooled": {
+        "accuracy": 0.9994496422674739,
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1": 0.9994997498749375,
+        "auc_roc": 0.9999941860465117,
+        "fpr": 0.0,
+        "fnr": 0.001
+      },
+      "fold_sd": {
+        "accuracy": 0.000753920210787444,
+        "precision": 0.0,
+        "recall": 0.001369306393762886,
+        "f1": 0.0006855100844870925,
+        "auc_roc": 8.387824080040536e-06,
+        "fpr": 0.0,
+        "fnr": 0.0013693063937629153
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 1.0,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 0.22997592174000608,
+      "feature_ms_per_review": 0.0
+    },
+    "TF-IDF char 3-5-grams + LR [normalized]": {
+      "pooled": {
+        "accuracy": 0.9994496422674739,
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1": 0.9994997498749375,
+        "auc_roc": 0.9995119339045289,
+        "fpr": 0.0,
+        "fnr": 0.001
+      },
+      "fold_sd": {
+        "accuracy": 0.000753920210787444,
+        "precision": 0.0,
+        "recall": 0.001369306393762886,
+        "f1": 0.0006855100844870925,
+        "auc_roc": 0.0006356315191367615,
+        "fpr": 0.0,
+        "fnr": 0.0013693063937629153
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 0.998,
+        "adversarial_bedrock_claude": 1.0,
+        "adversarial_gpt": 1.0
+      },
+      "classifier_ms_per_review": 1.3044796709533029,
+      "feature_ms_per_review": 0.0
+    },
+    "GPT-2 perplexity + log-rank (LR)": {
+      "pooled": {
+        "accuracy": 0.7702256466703358,
+        "precision": 0.7879387048937222,
+        "recall": 0.797,
+        "f1": 0.7924434501615709,
+        "auc_roc": 0.8617585679314566,
+        "fpr": 0.26254589963280295,
+        "fnr": 0.203
+      },
+      "fold_sd": {
+        "accuracy": 0.01088333488868835,
+        "precision": 0.007829755933496106,
+        "recall": 0.029864276318035888,
+        "f1": 0.013559146938274305,
+        "auc_roc": 0.004801374229110295,
+        "fpr": 0.018727082599345846,
+        "fnr": 0.029864276318035905
+      },
+      "recall_by_ai_source": {
+        "genreview_ai_neutral": 1.0,
+        "adversarial_bedrock_claude": 0.674,
+        "adversarial_gpt": 0.514
+      },
+      "classifier_ms_per_review": 0.0005562056263987679,
+      "feature_ms_per_review": 34.67419269406552
+    }
+  },
+  "rulebased_cache_max_abs_diff": 0.0
+}

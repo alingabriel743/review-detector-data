@@ -1,0 +1,54 @@
+{
+ "Word TF-IDF, LR|0": {
+  "recall": {
+   "blind_claude": 0.44799999999999995,
+   "blind_gemini": 0.0,
+   "blind_gpt": 0.0,
+   "neutral_claude": 0.036000000000000004,
+   "neutral_gemini": 0.0,
+   "paraphrase_gemini": 0.0
+  },
+  "recall_all": 0.08066666666666666,
+  "fpr": 0.0,
+  "auc": 0.9760354429339234
+ },
+ "Word TF-IDF, LR|10": {
+  "recall": {
+   "blind_claude": 0.952,
+   "blind_gemini": 0.1393095238095238,
+   "blind_gpt": 0.004651162790697674,
+   "neutral_claude": 0.976,
+   "neutral_gemini": 0.664,
+   "paraphrase_gemini": 0.937099584794441
+  },
+  "recall_all": 0.6121767118991105,
+  "fpr": 0.0,
+  "auc": 0.9996352778309999
+ },
+ "Word TF-IDF, LR|20": {
+  "recall": {
+   "blind_claude": 0.992,
+   "blind_gemini": 0.5290034013605441,
+   "blind_gpt": 0.2708322685066871,
+   "neutral_claude": 0.9960000000000001,
+   "neutral_gemini": 0.9879999999999999,
+   "paraphrase_gemini": 1.0
+  },
+  "recall_all": 0.7959726116445385,
+  "fpr": 0.0,
+  "auc": 0.9999680058503587
+ },
+ "Word TF-IDF, LR|50": {
+  "recall": {
+   "blind_claude": 1.0,
+   "blind_gemini": 0.9631700680272107,
+   "blind_gpt": 0.9757142857142856,
+   "neutral_claude": 1.0,
+   "neutral_gemini": 1.0,
+   "paraphrase_gemini": 1.0
+  },
+  "recall_all": 0.9898140589569161,
+  "fpr": 0.0,
+  "auc": 1.0
+ }
+}

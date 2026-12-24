@@ -1,0 +1,54 @@
+{
+ "Stylometry, XGBoost|0": {
+  "recall": {
+   "blind_claude": 0.6880000000000001,
+   "blind_gemini": 0.03249319727891156,
+   "blind_gpt": 0.16226509924184343,
+   "neutral_claude": 0.7959999999999999,
+   "neutral_gemini": 0.0,
+   "paraphrase_gemini": 0.4089774756362541
+  },
+  "recall_all": 0.34795596202616813,
+  "fpr": 0.0,
+  "auc": 0.9628455826667576
+ },
+ "Stylometry, XGBoost|10": {
+  "recall": {
+   "blind_claude": 0.9960000000000001,
+   "blind_gemini": 0.8281122448979591,
+   "blind_gpt": 0.8244032711474573,
+   "neutral_claude": 1.0,
+   "neutral_gemini": 0.9960000000000001,
+   "paraphrase_gemini": 0.9910010111223457
+  },
+  "recall_all": 0.9392527545279603,
+  "fpr": 0.009117364045295484,
+  "auc": 0.9982999225784208
+ },
+ "Stylometry, XGBoost|20": {
+  "recall": {
+   "blind_claude": 1.0,
+   "blind_gemini": 0.8850170068027211,
+   "blind_gpt": 0.8790552857994719,
+   "neutral_claude": 1.0,
+   "neutral_gemini": 1.0,
+   "paraphrase_gemini": 0.9956521739130434
+  },
+  "recall_all": 0.9599540777525394,
+  "fpr": 0.010399415327346765,
+  "auc": 0.9988613410245986
+ },
+ "Stylometry, XGBoost|50": {
+  "recall": {
+   "blind_claude": 1.0,
+   "blind_gemini": 0.9425102040816327,
+   "blind_gpt": 0.9569988925802878,
+   "neutral_claude": 1.0,
+   "neutral_gemini": 1.0,
+   "paraphrase_gemini": 1.0
+  },
+  "recall_all": 0.98325151611032,
+  "fpr": 0.011706604869830425,
+  "auc": 0.9993098251093235
+ }
+}

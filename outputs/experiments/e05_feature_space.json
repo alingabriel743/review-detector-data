@@ -1,0 +1,201 @@
+{
+  "pca_explained_variance": [
+    0.8694731343615311,
+    0.040670743407856536,
+    0.03736182754094611,
+    0.017103155418797148,
+    0.01520949476680832,
+    0.009334738811272062,
+    0.007292476341503734,
+    0.003554429351285116
+  ],
+  "pca_loadings_pc1_pc2": {
+    "PC1": {
+      "standardized_structure": 0.3425510543347582,
+      "predictable_criticism": 0.35788640778682784,
+      "excessive_balance": 0.34433035512089444,
+      "linguistic_homogeneity": 0.3588484813943826,
+      "generic_domain_language": 0.37254180723084157,
+      "conceptual_feedback": 0.3361296571183189,
+      "absence_personal_signals": 0.34694984323254574,
+      "repetition_patterns": 0.36755371034783807
+    },
+    "PC2": {
+      "standardized_structure": -0.5737326071632693,
+      "predictable_criticism": -0.172398134562025,
+      "excessive_balance": -0.13005276617845715,
+      "linguistic_homogeneity": 0.19798623212113411,
+      "generic_domain_language": 0.09385411185999003,
+      "conceptual_feedback": 0.729462439856739,
+      "absence_personal_signals": 0.07056116110701358,
+      "repetition_patterns": -0.19772350807487205
+    }
+  },
+  "marker_means_by_group": {
+    "AI adversarial (Claude Sonnet 4.6)": {
+      "standardized_structure": 0.0772,
+      "predictable_criticism": 0.20148,
+      "excessive_balance": 0.26189999999999997,
+      "linguistic_homogeneity": 0.2981,
+      "generic_domain_language": 0.16364,
+      "conceptual_feedback": 0.32989999999999997,
+      "absence_personal_signals": 0.0475,
+      "repetition_patterns": 0.10529999999999999
+    },
+    "AI adversarial (GPT 5.4)": {
+      "standardized_structure": 0.0526,
+      "predictable_criticism": 0.17726,
+      "excessive_balance": 0.29159999999999997,
+      "linguistic_homogeneity": 0.29919999999999997,
+      "generic_domain_language": 0.14312,
+      "conceptual_feedback": 0.3153,
+      "absence_personal_signals": 0.0417,
+      "repetition_patterns": 0.09592
+    },
+    "AI neutral (GPT-4o)": {
+      "standardized_structure": 0.8486999999999999,
+      "predictable_criticism": 0.6653300000000001,
+      "excessive_balance": 0.74752,
+      "linguistic_homogeneity": 0.8098,
+      "generic_domain_language": 0.79291,
+      "conceptual_feedback": 0.83961,
+      "absence_personal_signals": 0.89375,
+      "repetition_patterns": 0.6958099999999999
+    },
+    "Human (PeerRead)": {
+      "standardized_structure": 0.2811015911872705,
+      "predictable_criticism": 0.23426560587515302,
+      "excessive_balance": 0.2930844553243574,
+      "linguistic_homogeneity": 0.49053855569155447,
+      "generic_domain_language": 0.2769951040391677,
+      "conceptual_feedback": 0.495171358629131,
+      "absence_personal_signals": 0.3462607099143207,
+      "repetition_patterns": 0.18160342717258263
+    }
+  },
+  "difference_from_human_mean": {
+    "AI adversarial (Claude Sonnet 4.6)": {
+      "standardized_structure": -0.20390159118727053,
+      "predictable_criticism": -0.03278560587515303,
+      "excessive_balance": -0.03118445532435743,
+      "linguistic_homogeneity": -0.1924385556915545,
+      "generic_domain_language": -0.11335510403916771,
+      "conceptual_feedback": -0.165271358629131,
+      "absence_personal_signals": -0.2987607099143207,
+      "repetition_patterns": -0.07630342717258264
+    },
+    "AI adversarial (GPT 5.4)": {
+      "standardized_structure": -0.2285015911872705,
+      "predictable_criticism": -0.05700560587515302,
+      "excessive_balance": -0.0014844553243574254,
+      "linguistic_homogeneity": -0.1913385556915545,
+      "generic_domain_language": -0.13387510403916772,
+      "conceptual_feedback": -0.17987135862913095,
+      "absence_personal_signals": -0.30456070991432066,
+      "repetition_patterns": -0.08568342717258262
+    },
+    "AI neutral (GPT-4o)": {
+      "standardized_structure": 0.5675984088127294,
+      "predictable_criticism": 0.4310643941248471,
+      "excessive_balance": 0.45443554467564257,
+      "linguistic_homogeneity": 0.3192614443084455,
+      "generic_domain_language": 0.5159148959608323,
+      "conceptual_feedback": 0.344438641370869,
+      "absence_personal_signals": 0.5474892900856794,
+      "repetition_patterns": 0.5142065728274173
+    }
+  },
+  "mean_signed_shap_by_group": {
+    "AI adversarial (Claude Sonnet 4.6)": {
+      "standardized_structure": 0.26554906368255615,
+      "predictable_criticism": 1.7919368743896484,
+      "excessive_balance": 0.14553697407245636,
+      "linguistic_homogeneity": 0.8407950401306152,
+      "generic_domain_language": 0.47136592864990234,
+      "conceptual_feedback": 1.184189796447754,
+      "absence_personal_signals": 3.0494325160980225,
+      "repetition_patterns": 0.31358155608177185
+    },
+    "AI adversarial (GPT 5.4)": {
+      "standardized_structure": 0.578809916973114,
+      "predictable_criticism": 0.8801224827766418,
+      "excessive_balance": 0.46111083030700684,
+      "linguistic_homogeneity": 0.919050931930542,
+      "generic_domain_language": 0.8963780999183655,
+      "conceptual_feedback": 1.038503646850586,
+      "absence_personal_signals": 3.1846084594726562,
+      "repetition_patterns": 0.4587787687778473
+    },
+    "AI neutral (GPT-4o)": {
+      "standardized_structure": -0.755882740020752,
+      "predictable_criticism": 0.9212607741355896,
+      "excessive_balance": 2.4673054218292236,
+      "linguistic_homogeneity": 4.173871994018555,
+      "generic_domain_language": 1.4942066669464111,
+      "conceptual_feedback": -0.8514983654022217,
+      "absence_personal_signals": 0.7643895149230957,
+      "repetition_patterns": -0.04923629388213158
+    },
+    "Human (PeerRead)": {
+      "standardized_structure": -0.7605552673339844,
+      "predictable_criticism": 0.4139973521232605,
+      "excessive_balance": -0.848035454750061,
+      "linguistic_homogeneity": -2.6696979999542236,
+      "generic_domain_language": -1.5959075689315796,
+      "conceptual_feedback": -0.632297694683075,
+      "absence_personal_signals": -1.857946753501892,
+      "repetition_patterns": -0.5844975709915161
+    }
+  },
+  "mean_abs_shap_by_group": {
+    "AI adversarial (Claude Sonnet 4.6)": {
+      "standardized_structure": 0.38819870352745056,
+      "predictable_criticism": 2.0190868377685547,
+      "excessive_balance": 0.8545324206352234,
+      "linguistic_homogeneity": 1.0624815225601196,
+      "generic_domain_language": 0.9439554810523987,
+      "conceptual_feedback": 1.3107821941375732,
+      "absence_personal_signals": 3.0766594409942627,
+      "repetition_patterns": 0.5091381072998047
+    },
+    "AI adversarial (GPT 5.4)": {
+      "standardized_structure": 0.585049569606781,
+      "predictable_criticism": 1.5996044874191284,
+      "excessive_balance": 0.6959119439125061,
+      "linguistic_homogeneity": 1.0520877838134766,
+      "generic_domain_language": 1.0673158168792725,
+      "conceptual_feedback": 1.206687331199646,
+      "absence_personal_signals": 3.1846084594726562,
+      "repetition_patterns": 0.4805697500705719
+    },
+    "AI neutral (GPT-4o)": {
+      "standardized_structure": 0.755882740020752,
+      "predictable_criticism": 0.9232078790664673,
+      "excessive_balance": 2.504856824874878,
+      "linguistic_homogeneity": 4.179110527038574,
+      "generic_domain_language": 1.4967926740646362,
+      "conceptual_feedback": 0.8514983654022217,
+      "absence_personal_signals": 0.7806668281555176,
+      "repetition_patterns": 0.06109386682510376
+    },
+    "Human (PeerRead)": {
+      "standardized_structure": 0.8921254277229309,
+      "predictable_criticism": 1.1325500011444092,
+      "excessive_balance": 0.9152975678443909,
+      "linguistic_homogeneity": 2.701554775238037,
+      "generic_domain_language": 1.695502519607544,
+      "conceptual_feedback": 1.1158825159072876,
+      "absence_personal_signals": 2.2034590244293213,
+      "repetition_patterns": 0.7029571533203125
+    }
+  },
+  "n_misclassified_oof_r0": 33,
+  "misclassified_by_source": {
+    "peerread_iclr_2017": 13,
+    "adversarial_bedrock_claude": 7,
+    "adversarial_gpt": 5,
+    "peerread_acl_2017": 4,
+    "peerread_conll_2016": 2,
+    "genreview_ai_neutral": 2
+  }
+}

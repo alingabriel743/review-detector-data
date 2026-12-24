@@ -1,0 +1,351 @@
+{
+ "n_train": 3276,
+ "n_unique_polished": 129,
+ "external": {
+  "ICLR 2024": {
+   "n": 200,
+   "n_manuscripts": 52,
+   "median_words": 345.0,
+   "Rule-based markers + XGBoost [raw]": {
+    "fp": 7,
+    "fpr": 0.035,
+    "fpr_ci95_cluster": [
+     0.014354066985645933,
+     0.0625
+    ]
+   },
+   "Stylometric + XGBoost [raw]": {
+    "fp": 5,
+    "fpr": 0.025,
+    "fpr_ci95_cluster": [
+     0.004878048780487805,
+     0.052356644228371975
+    ]
+   },
+   "TF-IDF word + LR [raw]": {
+    "fp": 3,
+    "fpr": 0.015,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.03465777547904042
+    ]
+   },
+   "TF-IDF char + LR [raw]": {
+    "fp": 8,
+    "fpr": 0.04,
+    "fpr_ci95_cluster": [
+     0.01020408163265306,
+     0.07575757575757576
+    ]
+   },
+   "Rule-based markers + XGBoost [normalized]": {
+    "fp": 6,
+    "fpr": 0.03,
+    "fpr_ci95_cluster": [
+     0.009950248756218905,
+     0.05584468558997199
+    ]
+   },
+   "Stylometric + XGBoost [normalized]": {
+    "fp": 10,
+    "fpr": 0.05,
+    "fpr_ci95_cluster": [
+     0.020722717803536135,
+     0.08213431943821899
+    ]
+   },
+   "TF-IDF word + LR [normalized]": {
+    "fp": 2,
+    "fpr": 0.01,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.02577319587628866
+    ]
+   },
+   "TF-IDF char + LR [normalized]": {
+    "fp": 8,
+    "fpr": 0.04,
+    "fpr_ci95_cluster": [
+     0.01020408163265306,
+     0.07575757575757576
+    ]
+   }
+  },
+  "eLife": {
+   "n": 600,
+   "n_manuscripts": 285,
+   "median_words": 291.0,
+   "Rule-based markers + XGBoost [raw]": {
+    "fp": 16,
+    "fpr": 0.02666666666666667,
+    "fpr_ci95_cluster": [
+     0.014754098360655738,
+     0.04058503362120113
+    ]
+   },
+   "Stylometric + XGBoost [raw]": {
+    "fp": 32,
+    "fpr": 0.05333333333333334,
+    "fpr_ci95_cluster": [
+     0.03595862431730683,
+     0.07178631051752922
+    ]
+   },
+   "TF-IDF word + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [raw]": {
+    "fp": 4,
+    "fpr": 0.006666666666666667,
+    "fpr_ci95_cluster": [
+     0.0016233766233766235,
+     0.01384083044982699
+    ]
+   },
+   "Rule-based markers + XGBoost [normalized]": {
+    "fp": 15,
+    "fpr": 0.025,
+    "fpr_ci95_cluster": [
+     0.013332225913621263,
+     0.03814420422802928
+    ]
+   },
+   "Stylometric + XGBoost [normalized]": {
+    "fp": 67,
+    "fpr": 0.11166666666666666,
+    "fpr_ci95_cluster": [
+     0.08639736040609138,
+     0.1390816034131431
+    ]
+   },
+   "TF-IDF word + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [normalized]": {
+    "fp": 6,
+    "fpr": 0.01,
+    "fpr_ci95_cluster": [
+     0.003246621692731904,
+     0.018581081081081082
+    ]
+   }
+  },
+  "EGU": {
+   "n": 101,
+   "n_manuscripts": 74,
+   "median_words": 357.0,
+   "Rule-based markers + XGBoost [raw]": {
+    "fp": 5,
+    "fpr": 0.04950495049504951,
+    "fpr_ci95_cluster": [
+     0.009900990099009901,
+     0.0970873786407767
+    ]
+   },
+   "Stylometric + XGBoost [raw]": {
+    "fp": 1,
+    "fpr": 0.009900990099009901,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.030927835051546393
+    ]
+   },
+   "TF-IDF word + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "Rule-based markers + XGBoost [normalized]": {
+    "fp": 5,
+    "fpr": 0.04950495049504951,
+    "fpr_ci95_cluster": [
+     0.009900990099009901,
+     0.0970873786407767
+    ]
+   },
+   "Stylometric + XGBoost [normalized]": {
+    "fp": 3,
+    "fpr": 0.0297029702970297,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.06593406593406594
+    ]
+   },
+   "TF-IDF word + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "PeerRead, before polishing": {
+   "n": 129,
+   "n_manuscripts": 119,
+   "median_words": 248.0,
+   "Rule-based markers + XGBoost [raw]": {
+    "fp": 5,
+    "fpr": 0.03875968992248062,
+    "fpr_ci95_cluster": [
+     0.0078125,
+     0.072
+    ]
+   },
+   "Stylometric + XGBoost [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF word + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "Rule-based markers + XGBoost [normalized]": {
+    "fp": 5,
+    "fpr": 0.03875968992248062,
+    "fpr_ci95_cluster": [
+     0.0078125,
+     0.072
+    ]
+   },
+   "Stylometric + XGBoost [normalized]": {
+    "fp": 1,
+    "fpr": 0.007751937984496124,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.024
+    ]
+   },
+   "TF-IDF word + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "PeerRead, after grammar-only polishing": {
+   "n": 129,
+   "n_manuscripts": 119,
+   "median_words": 246.0,
+   "Rule-based markers + XGBoost [raw]": {
+    "fp": 4,
+    "fpr": 0.031007751937984496,
+    "fpr_ci95_cluster": [
+     0.007462686567164179,
+     0.06153846153846154
+    ]
+   },
+   "Stylometric + XGBoost [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF word + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [raw]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "Rule-based markers + XGBoost [normalized]": {
+    "fp": 4,
+    "fpr": 0.031007751937984496,
+    "fpr_ci95_cluster": [
+     0.007462686567164179,
+     0.06153846153846154
+    ]
+   },
+   "Stylometric + XGBoost [normalized]": {
+    "fp": 1,
+    "fpr": 0.007751937984496124,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.024
+    ]
+   },
+   "TF-IDF word + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   },
+   "TF-IDF char + LR [normalized]": {
+    "fp": 0,
+    "fpr": 0.0,
+    "fpr_ci95_cluster": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

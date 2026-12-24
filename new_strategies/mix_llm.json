@@ -1,0 +1,48 @@
+{
+ "LLM markers|0": {
+  "human": 0.0038964303670186023,
+  "mix25": 0.055999999999999994,
+  "auc25": 0.7217671730944033,
+  "mix50": 0.0,
+  "auc50": 0.6841454622942742,
+  "mix75": 0.024,
+  "auc75": 0.5834344257655515
+ },
+ "LLM markers|10": {
+  "human": 0.009092225784863106,
+  "mix25": 0.052000000000000005,
+  "auc25": 0.672415280732772,
+  "mix50": 0.027999999999999997,
+  "auc50": 0.6592355638128914,
+  "mix75": 0.08,
+  "auc75": 0.720951847745381
+ },
+ "LLM markers|50": {
+  "human": 0.014270707433932989,
+  "mix25": 0.064,
+  "auc25": 0.6506496958436966,
+  "mix50": 0.048,
+  "auc50": 0.6438163508568652,
+  "mix75": 0.17600000000000002,
+  "auc75": 0.7592608252674478
+ },
+ "typography": {
+  "rescored": 326,
+  "n": 400,
+  "acc_raw": 0.99,
+  "acc_norm": 0.9875,
+  "fpr_norm": 0.0,
+  "fnr_norm": 0.016666666666666666,
+  "changed": 9,
+  "icc": {
+   "standardized_structure": 0.996,
+   "predictable_criticism": 0.967,
+   "excessive_balance": 0.963,
+   "linguistic_homogeneity": 0.958,
+   "generic_domain_language": 0.987,
+   "conceptual_feedback": 0.95,
+   "absence_personal_signals": 0.996,
+   "repetition_patterns": 0.99
+  }
+ }
+}

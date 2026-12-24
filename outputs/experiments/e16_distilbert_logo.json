@@ -1,0 +1,39 @@
+{
+  "protocol": "human train = grouped folds 1-4, human test = fold 0; AI train = remaining sources minus held-out manuscripts; AI test = all reviews of held-out source(s)",
+  "hold_out_neutral_gpt4o": {
+    "distilbert": {
+      "recall_held_out": 0.0,
+      "fpr": 0.0,
+      "auc_roc": 0.9460274390243902
+    },
+    "n_test_ai": 1000,
+    "n_test_human": 328
+  },
+  "hold_out_adv_claude": {
+    "distilbert": {
+      "recall_held_out": 0.426,
+      "fpr": 0.0,
+      "auc_roc": 0.9988414634146341
+    },
+    "n_test_ai": 500,
+    "n_test_human": 328
+  },
+  "hold_out_adv_gpt54": {
+    "distilbert": {
+      "recall_held_out": 0.828,
+      "fpr": 0.0,
+      "auc_roc": 0.999219512195122
+    },
+    "n_test_ai": 500,
+    "n_test_human": 328
+  },
+  "train_neutral_only_test_both_adversarial": {
+    "distilbert": {
+      "recall_held_out": 0.0,
+      "fpr": 0.003048780487804878,
+      "auc_roc": 0.24213262195121954
+    },
+    "n_test_ai": 1000,
+    "n_test_human": 328
+  }
+}

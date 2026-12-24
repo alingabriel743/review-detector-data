@@ -1,0 +1,494 @@
+id,stratum,source,group,label,review_text,standardized_structure,predictable_criticism,excessive_balance,linguistic_homogeneity,generic_domain_language,conceptual_feedback,absence_personal_signals,repetition_patterns
+S1-400,human,peerread_iclr_2017,peerread_iclr_2017:735,0,"The paper proposes a nonlinear regularizer for solving ill-posed inverse problems. The latent variables (or causal factors) corresponding to the observed data are assumed to lie near a low dimensional subspace in an RKHS induced by a predetermined kernel. The proposed regularizer can be seen as an extension of the linear low-rank assumption on the latent factors. A nuclear norm penalty on the Cholesky factor of the kernel matrix is used as a relaxation for the dimensionality of the subspace. Empirical results are reported on two tasks involving linear inverse problems -- missing feature imputation, and estimating non-rigid 3D structures from a sequence of 2D orthographic projections -- and the proposed method is shown to outperform linear low-rank regularizer. 
+
+The clarity of the paper has scope for improvement (particularly, Introduction) - the back and forth b/w dimensionality reduction techniques and inverse problems is confusing at times. Clearly defining the ill-posed inverse problem first and then motivating the need for a regularizer (which brings dimensionality reduction techniques into the picture) may be a more clear flow in my opinion. 
+
+The motivation behind relaxation of rank() in Eq 1 to nuclear-norm in Eq 2 is not clear to me in this setting. The relaxation does not yield a convex problem over S,C (Eq 5) and also increases the computations (Algo 2 needs to do full SVD of K(S) every time). The authors should discuss pros/cons over the alternate approach that fixes the rank of C (which can be selected using cross-validation, in the same way as $\tau$ is selected), leaving just the first two terms in Eq 5. For this simpler objective, an interesting question to ask would be -- are there kernel functions for which it can solved in a scalable manner? 
+
+The proposed alternating optimization approach in the current form is computationally intensive and seems hard to scale to even moderate sized data -- in every iteration one needs to compute the kernel matrix over S and perform full SVD over the kernel matrix (Algo 2). Empirical evaluations are also not extensive -- (i) the dataset used for feature imputation is old and non-standard, (ii) for structure estimation from motion on CMU dataset, the paper only compares with linear low-rank regularization, (iii) there is no comment/study on the convergence of the alternating procedure (Algo 1).",0.15,0.25,0.1,0.45,0.2,0.3,0.35,0.15
+S1-401,human,peerread_iclr_2017,peerread_iclr_2017:624,0,"The main merit of this paper is to draw again attention to how crucial initialization of deep network *can* be; and to counter the popular impression that modern architectures and improved gradient descent techniques make optimization local minima and saddle points no longer a  problem. 
+
+While the paper provides interesting counter-examples that showcase how bad initialization mixed with particular data can lead the optimization to get stuck at a poor solution, these feel like contrived artificial constructs. More importantly the paper does not consider popular heuristics that likely help to avoid getting stuck, such as: non-saturating activation functions (e.g. leaky RELU), batch-norm, skip connections (resnet), that can all be thought of as contributing to keep the gradients flowing. 
+
+The paper puts up a big warning sign about potential initialization problems (with standard RELU nets), but without proposing new solutions or workarounds, nor carrying out a systematic analysis of how this picture is affected by most commonly used current heuristic techniques (in architecture, initialization and training). Such a broader scope analysis, especially if it did lead to insights of practical relevance, could much increase the value of the paper for the reader.",0.05,0.3,0.35,0.55,0.25,0.7,0.75,0.15
+S1-402,human,peerread_iclr_2017,peerread_iclr_2017:433,0,"Building on earlier work on a model called NICE, this paper presents an approach to constructing deep feed-forward generative models. The model is evaluated on several datasets. While it does not achieve state-of-the-art performance, it advances an interesting class of models. The paper is mostly well written and clear.
+
+Given that inference and generation are both efficient and exact, and given that this represents a main advantage over other models, it would be great if the authors could provide some motivating example applications where this is needed/would be useful.
+
+The authors claim that “unlike both variational autoencoders and GANs, our technique is able to learn a semantically meaningful latent space which is as high dimensional as the input space.” Where is the evidence for this claim? I didn’t see any analysis of the semantic meaningfulness of the latent space learned by real NVP. Stronger evidence that the learned representations are actually useful for downstream tasks would be nice.
+
+I still think the author’s intuitions around the “fixed reconstruction cost of L2” are very vague. The factorial Gaussian assumption itself does not limit the generative model, it merely smoothes an otherwise arbitrary distribution, and to a degree which can be arbitrarily small, p(x) = \int p(z) N(x | f(z), \sigma^2) dz. How a lose lower bound plays into this is not clear from the paper.",0.1,0.2,0.3,0.5,0.2,0.5,0.3,0.1
+S1-403,human,peerread_iclr_2017,peerread_iclr_2017:703,0,"This seems like a reasonable study, though it's not my area of expertise. I found no fault with the work or presentation, but did not follow the details or know the comparable literature. 
+
+There seem to be real gains to be had through this technique, though they are only in terms of efficiency in hardware, not changing accuracy on a task. The tasks chosen (Alexnet / VGG) seem reasonable. The results are in simulation rather than in actual hardware.
+
+The topic seems a little specialized for ICLR, since it does not describe any new advances in learning or representations, albeit that the CFP includes ""hardware"".  I think the appeal among attendees will be rather limited. 
+
+Please learn to use parenthetical references correctly. As is your references make reading harder.",0.05,0.15,0.2,0.35,0.25,0.75,0.1,0.1
+S1-404,human,peerread_iclr_2017,peerread_iclr_2017:395,0,"The paper introduces Edward, a probabilistic programming language
+built over TensorFlow and Python, and supporting a broad range of most
+popular contemporary methods in probabilistic machine learning.
+
+
+Quality:
+
+The Edward library provides an extremely impressive collection of
+modern probabilistic inference methods in an easily usable form.
+The paper provides a brief review of the most important techniques
+especially from a representation learning perspective, combined with
+two experiments on implementing various modern variational inference
+methods and GPU-accelerated HMC.
+
+The first experiment (variational inference) would be more valuable if
+there was a clear link to complete code to reproduce the results
+provided. The HMC experiment looks OK, except the characterising Stan
+as a hand-optimised implementation seems unfair as the code is clearly
+not hand-optimised for this specific model and hardware configuration.
+I do not think anyone doubts the quality of your implementation, so
+please do not ruin the picture by unsubstantiated sensationalist
+claims. Instead of current drama, I would suggest comparing
+head-to-head against Stan on single core and separately reporting the
+extra speedups you gain from parallelisation and GPU. These numbers
+would also help the readers to estimate the performance of the method
+for other hardware configurations.
+
+
+Clarity:
+
+The paper is in general clearly written and easy to read. The numerous
+code examples are helpful, but also difficult as it is sometimes
+unclear what is missing. It would be very helpful if the authors could
+provide and clearly link to a machine-readable companion (a Jupyter
+notebook would be great, but even text or HTML would be easier to
+copy-paste from than a pdf like the paper) with complete runnable code
+for all the examples.
+
+
+Originality:
+
+The Edward library is clearly a unique collection of probabilistic
+inference methods. In terms of the paper, the main threat to novelty
+comes from previous publications of the same group. The main paper
+refers to Tran et al. (2016a) which covers a lot of similar material,
+although from a different perspective. It is unclear if the other
+paper has been published or submitted somewhere and if so, where.
+
+
+Significance:
+
+It seems very likely Edward will have a profound impact on the field
+of Bayesian machine learning and deep learning.
+
+
+Other comments:
+
+In Sec. 2 you draw a clear distinction between specialised languages
+(including Stan) and Turing-complete languages such as Edward. This
+seems unfair as I believe Stan is also Turing complete. Additionally
+no proof is provided to support the Turing-completeness of Edward.",0.85,0.2,0.45,0.55,0.3,0.4,0.25,0.2
+S1-405,human,peerread_iclr_2017,peerread_iclr_2017:419,0,"This work combines a LDA-type topic model with a RNN and models this by having an additive effect on the predictive distribution via the topic parameters. A variational auto-encoder is used to infer the topic distribution for a given piece of text and the RNN is trained as a RNNLM. The last hidden state of the RNNLM and the topic parameters are then concatenated to use as a feature representation.
+
+The paper is well written and easy to understand. Using the topic as an additive effect on the vocabulary allows for easy inference but intuitively I would expect the topic to affect the dynamics too, e.g. the state of the RNN. The results on using this model as a feature extractor for IMDB are quite strong. Is the RNN fine-tuned on the labelled IMDB data? However, the results for PTB are weaker. From the original paper, an ensemble of 2 LSTMs is able to match the topicRNN score. This method of jointly modelling topics and a language model seems effective and relatively easy to implement.
+
+Finally, the IMDB result is no longer state of the art since this result appeared in May (Miyato et al., Adversarial Training Methods for Semi-Supervised Text Classification).
+
+Some questions:
+How important is the stop word modelling? What do the results look like if l_t = 0.5 for all t?
+
+It seems surprising that the RNN was more effective than the LSTM. Was gradient clipping tried in the topicLSTM case? Do GRUs also fail to work?
+
+It is also unfortunate that the model requires a stop-word list. Is the link in footnote 4 the one that is used in the experiments?
+
+Does factoring out the topics in this way allow the RNN to scale better with more neurons? How reasonable does the topic distribution look for individual documents? How peaked do they tend to be? Can you show some examples of the inferred distribution? The topics look odd for IMDB with the top word of two of the topics being the same: 'campbell'. It would be interesting to compare these topics with those inferred by LDA on the same datasets.
+
+Minor comments:
+Below figure 2: GHz -> GB
+\Gamma is not defined.",0.2,0.15,0.25,0.35,0.2,0.3,0.25,0.1
+S1-406,human,peerread_acl_2017,peerread_acl_2017:691,0,"- Overview:
+
+The paper proposes a new model for training sense embeddings grounded in a
+lexical-semantic resource (in this case WordNet). There is no direct evaluation
+that the learned sense vectors are meaningful; instead, the sense vectors are
+combined back into word embeddings, which are evaluated in a downstream task:
+PP attachment prediction.
+
+- Strengths:
+
+PP attachment results seem solid.
+
+- Weaknesses:
+
+Whether the sense embeddings are meaningful remains uninvestigated. 
+
+The probabilistic model has some details that are hard to understand. Are the
+\lambda_w_i hyperparameters or trained? Where does “rank” come from, is
+this taken from the sense ranks in WordNet?
+
+Related work: the idea of expressing embeddings of words as a convex
+combination of sense embeddings has been proposed a number of times previously.
+For instance, Johansson and Nieto Piña “Embedding a semantic network in a
+word space” (NAACL, 2015) decomposed word embeddings into ontology-grounded
+sense embeddings based on this idea. Also in unsupervised sense vector training
+this idea has been used, for instance by Arora et al “Linear Algebraic
+Structure of Word Senses, with Applications to Polysemy”.
+
+Minor comments:
+
+no need to define types and tokens, this is standard terminology
+
+why is the first \lamba_w_i in equation 4 needed if the probability is
+unnormalized?
+
+- General Discussion:",0.75,0.2,0.1,0.45,0.2,0.35,0.8,0.15
+S1-407,human,peerread_iclr_2017,peerread_iclr_2017:744,0,"The paper presents a layer architecture where a single parameter is used to  gate the output response of layer to amplify or suppress it. It is shown that such an architecture can ease optimization of a deep network as it is easy to learn identity mappings in layers helping in better gradient propagation to lower layers (better supervision). 
+
+Using an introduced SDI metric it shown that gated residual networks can most easily learn identity mappings compared to other architectures. 
+
+Although good theoretical reasoning is presented the observed experimental evidence of learned k values does not seem to strongly support the theory given that learned  k values are mostly very small and not varying much across layers. Also, experimental validation of the approach is not quite strong in terms of reported performances and number of large scale experiments.",0.1,0.3,0.4,0.6,0.35,0.65,0.75,0.15
+S1-408,human,peerread_iclr_2017,peerread_iclr_2017:568,0,"This paper proposes a character-aware attention residual network for sentence embedding. Several text classification tasks are used to evaluate the effectiveness of the proposed model. On two of the three tasks, the residual network outforms a few baselines, but couldn't beat the simple TFIDF-SVM on the last one.
+
+This work is not novel enough. Character information has been applied in many previously published work, as cited by the authors. Residual network is also not new.
+
+Why not testing the model on a few more widely used datasets for short text classification, such as TREC? More competitive baselines can be compared to. Also, it's not clear how the ""Question"" dataset was created and which domain it is.
+
+Last, it is surprising that the format of citations throughout the paper is all wrong. 
+
+For example:
+like Word2Vec Mikolov et al. (2013)
+->
+like Word2Vec (Mikolov et al., 2013)
+
+The citations can't just mix with the normal text. Please refer to other published papers.",0.1,0.35,0.05,0.45,0.3,0.55,0.6,0.1
+S1-409,human,peerread_iclr_2017,peerread_iclr_2017:785,0,"This paper introduces a neural network architecture and training procedure for predicting the speed of a vehicle several seconds into the future based on video and vehicle state input. The architecture allows several RNNs to compete to make the best predictions, with only the best prediction receiving back propagation training at each time step. Preliminary experimental results show that this scheme can yield reduced prediction error.
+
+ It is not clear how the best-performing RNN is chosen for each time point at test time. That is, how is the “integrated prediction” obtained in Fig. 7? Is the prediction the one with minimum error over all of the output layers? If so, this means the prediction cannot be made until you already know the value to be predicted.
+
+It seems possible that a larger generic RNN might be able to generate accurate predictions. If I understand correctly, the competitive architectures have many more parameters than the baseline. Is the improved performance here due to the competitive scheme, or just a larger model? 
+
+A large amount of additional work is required to sustain the claim that this scheme is successfully extracting driver ‘intentions’. It would be interesting to see if the scheme, suitably extended, can automatically infer the intention to stop at a stop sign vs slowing but not stopping due to a car in front, say, or to pass a car vs simply changing lanes. Adding labels to the dataset may enable this comparison more clearly.
+
+More generally, the intention of the driver seems more related to the goals they are pursuing at the moment; there is a fair amount of work in inverse reinforcement learning that examines this problem (some of it in the context of driving style as well).",0.1,0.2,0.1,0.5,0.2,0.5,0.5,0.1
+S1-410,human,peerread_iclr_2017,peerread_iclr_2017:709,0,"Authors propose the use of layer-wise language model-like pretraining for encoder-decoder models. This allows to leverage separate source and target corpora (in unsupervised manner) without necessity of large amounts of parallel training corpora. The idea is in principle fairly simple, and rely on initial optimising both encoder and decoder with LSTM tasked to perform language modelling. 
+
+The ideas are not new, and the paper is more like a successful compilation of several approaches that have been around for some time. The experimental validation, though, offers some interesting insights into importance of initialization, and the effectiveness of different initialisations approaches in enc-dec setting.
+
+The regulariser you propose to use on page 3, looks like typical multi-task objective function, especially it is used in an alternating manner would be interesting to see whether similar performance might have been obtained starting with this objective, from random initialisation.
+
+You should probably give credit for encoder-decoder like-RNN models published in 1990s.
+
+Minors:
+Pg. 2, Sec 2.1 2nd paragraph: can be different sizes -> can be of different sizes",0.2,0.3,0.3,0.4,0.35,0.55,0.6,0.15
+S1-411,human,peerread_iclr_2017,peerread_iclr_2017:467,0,"This paper provides an interesting idea, which extends GAN by taking into account bidirectional network. Totally, the paper is well-written, and easy to follow what is contribution of this paper. From the theoretical parts, the proposed method, BiGAN, inherits similar properties in GAN. The experimental results show that BiGAN is competitive with other methods. A drawback would a non-convex optimization problem in BiGAN, this paper is still suitable to be accepted in my opinion.",0.05,0.45,0.7,0.6,0.75,0.85,0.3,0.2
+S1-412,human,peerread_iclr_2017,peerread_iclr_2017:335,0,"This is an 18 page paper plus appendix which presents a mathematical derivation for infomax for an actual neural population with noise.  The original Bell & Sejnowski infomax framework only considered the no noise case.  Results are shown for natural image patches and the mnist dataset, which qualitatively resemble results obtained with other methods.
+
+This seems like an interesting and potentially more general approach to unsupervised learning.  However the paper is quite long and it was difficult for me to follow all the twists and turns.  For example the introduction of the hierarchical model was confusing and it took several iterations to understand where this was going.  'Hierarchical' is probably not the right terminology here because it's not like a deep net hierarchy, it's just decomposing the tuning curve function into different parts.  I would recommend that the authors try to condense the paper so that the central message and important steps are conveyed in short order, and then put the more complete mathematical development into a supplementary document.
+
+Also, the authors should look at the work of Karklin & Simoncelli 2011 which is highly related.  They also use an infomax framework for a noisy neural population to derive on and off cells in the retina, and they show the conditions under which orientation selectivity emerges.",0.05,0.15,0.3,0.45,0.2,0.55,0.1,0.05
+S1-413,human,peerread_iclr_2017,peerread_iclr_2017:366,0,"This paper proposes the use of neural variational inference method for topic models. The paper shows a nice trick to approximate Dirichlet prior using softmax basis with a Gaussian and then the model is trained to maximize the variational lower bound. Also, the authors study a better way to alleviate the component collapsing issue, which has been problematic for continuous latent variables that follow Gaussian distribution. The results look promising and the experimental protocol sounds fine.
+
+Minor comments:
+Please add citation to [1] or [2] for neural variational inference, and [2] for VAE. 
+A typo in “This approximation to the Dirichlet prior p(θ|α) is results in the distribution”, it should be “This approximation to the Dirichlet prior p(θ|α) results in the distribution”
+
+In table 2, it is written that DMFVI was trained more than 24hrs but failed to deliver any result, but why not wait until the end and report the numbers?
+
+In table 3, why are the perplexities of LDA-Collapsed Gibbs and NVDM are lower while the proposed models (ProdLDA) generates more coherent topics? What is your intuition on this?
+
+How does the training speed (until the convergence) differs by using different learning-rate and momentum scheduling approaches shown as in figure 1?
+
+It may be also interesting to add some more analysis on the latent variables z (component collapsing and etc., although your results indirectly show that the learning-rate and momentum scheduling trick removes this issue).
+
+Overall, the paper clearly proposes its main idea, explain why it is good to use NVI, and its experimental results support the original claim. It explains well what are the challenges and demonstrate their solutions. 
+
+[1] Minh et al., Neural Variational Inference and Learning in Belief Networks, ICML’14
+[2] Rezende et al., Stochastic Backpropagation and Approximate Inference in Deep Generative Models, ICML’14",0.2,0.15,0.35,0.45,0.25,0.3,0.55,0.15
+S1-414,human,peerread_iclr_2017,peerread_iclr_2017:750,0,"This paper proposes analysis of regularization, weight Froebius-norm and feature L2 norm, showing that it is equivalent to another proposed regularization, gradient magnitude loss. They then argue that: 1) it is helpful to low-shot learning, 2) it is numerically stable, 3) it is a soft version of Batch Normalization. Finally, they demonstrate experimentally that such a regularization improves performance on low-shot tasks.
+
+First, this is a nice analysis of some simple models, and proposes interesting insights in some optimization issues. Unfortunately, the authors do not demonstrate, nor argue in a convincing manner, that such an analysis extends to deep non-linear computation structures. I feel like the authors could write a full paper about ""results can be derived for φ(x) with convex differentiable non-linear activation functions such as ReLU"", both via analysis and experimentation to measure numerical stability.
+
+Second, the authors again show an interesting correspondance to batch normalization, but IMO fail to experimentally show its relevance.
+
+Finally, I understand the appeal of the proposed method from a numerical stability point of view, but am not convinced that it has any effect on low-shot learning in the high dimensional spaces that deep networks are used for.
+
+I commend the authors for contributing to the mathematical understanding of our field, but I think they have yet to demonstrate the large scale effectiveness of what they propose. At the same time, I feel like this paper does not have a clear and strong message. It makes various (interesting) claims about a number of things, but they seem more or less disparate, and only loosely related to low-shot learning.
+
+notes:
+- ""an expectation taken with respect to the empirical distribution generated by the training set"", generally the training set is viewed as a ""montecarlo"" sample of the underlying, unknown data distribution \mathcal{D}.
+- ""we can see that our model learns meaningful representations"", it gets a 6.5% improvement on the baseline, but there is no analysis of the meaningfulness of the representations.
+- ""Table 13.2"" should be ""Table 2"".
+- please be mindful of formatting, some citations should be parenthesized and there are numerous extraneous and missing spacings between words and sentences.",0.2,0.25,0.45,0.35,0.3,0.45,0.1,0.2
+S1-415,human,peerread_iclr_2017,peerread_iclr_2017:661,0,"The authors introduce a semi-supervised method for neural networks, inspired from label propagation.
+
+The method appears to be exactly the same than the one proposed in (Weston et al, 2008) (the authors cite the 2012 paper). The optimized objective function in eq (4) is exactly the same than eq (9) in (Weston et al, 2008).
+
+As possible novelty, the authors propose to use the adjacency matrix as input to the neural network, when there are no other features, and show success on the BlogCatalog dataset.
+
+Experiments on text classification use neighbors according to word2vec average embedding to build the adjacency matrix. Top reported accuracies are not convincing compared to (Zhang et al, 2015) reported performance. Last experiment is on semantic intent classification, which a custom dataset; neighbors are also found according to a word2vec metric.
+
+In summary, the paper propose few applications to the original (Weston et al, 2008) paper. It rebrands the algorithm under a new name, and does not bring any scientific novelty, and the experimental section lacks existing baselines to be convincing.",0.1,0.3,0.05,0.55,0.2,0.35,0.75,0.2
+S1-416,human,peerread_iclr_2017,peerread_iclr_2017:708,0,"The authors propose a method to generate adversarial examples w/o relying on knowledge of the network architecture or network gradients.
+
+The idea has some merit, however, as mentioned by one of the reviewers, the field has been studied widely, including black box setups.
+
+My main concern is that the first set of experiments allows images that are not in image space. The authors acknowledge this fact on page 7 in the first paragraph. In my opinion, this renders these experiments completely meaningless. At the very least, the outcome is not surprising to me at all.
+
+The greedy search procedure remedies this issue. The description of the proposed method is somewhat convoluted. AFAICT, first a candidate set of pixels is generated by using PERT. Then the pixels are perturbed using CYCLIC.
+It is not clear why this approach results in good/minimal perturbations as the candidate pixels are found using a large ""p"" that can result in images outside the image space. The choice of this method does not seem to be motivated by the authors.
+
+In conclusion, while the authors to an interesting investigation and propose a method to generate adversarial images from a black-box network, the overall approach and conclusions seem relatively straight forward. The paper is verbosely written and I feel like the findings could be summarized much more succinctly.",0.1,0.2,0.2,0.4,0.3,0.4,0.1,0.15
+S1-417,human,peerread_iclr_2017,peerread_iclr_2017:680,0,"* Summary: This paper proposes a neural machine translation model that translates the source and the target texts in an end to end manner from characters to characters. The model can learn morphology in the encoder and in the decoder the authors use a hierarchical decoder. Authors provide very compelling results on various bilingual corpora for different language pairs. The paper is well-written, the results are competitive compared to other baselines in the literature.
+
+
+* Review:
+     - I think the paper is very well written, I like the analysis presented in this paper. It is clean and precise. 
+     - The idea of using hierarchical decoders have been explored before, e.g. [1]. Can you cite those papers?
+     - This paper is mainly an application paper and it is mainly the application of several existing components on the character-level NMT tasks. In this sense, it is good that authors made their codes available online. However, the contributions from the general ML point of view is still limited.
+                   
+* Some Requests:
+ -Can you add the size of the models to the Table 1? 
+- Can you add some of the failure cases of your model, where the model failed to translate correctly?
+
+* An Overview of the Review:
+
+Pros:
+    - The paper is well written
+    - Extensive analysis of the model on various language pairs
+    - Convincing experimental results.    
+    
+Cons:
+    - The model is complicated.
+    - Mainly an architecture engineering/application paper(bringing together various well-known techniques), not much novelty.
+    - The proposed model is potentially slower than the regular models since it needs to operate over the characters instead of the words and uses several RNNs.
+
+[1] Serban IV, Sordoni A, Bengio Y, Courville A, Pineau J. Hierarchical neural network generative models for movie dialogues. arXiv preprint arXiv:1507.04808. 2015 Jul 17.",0.75,0.55,0.65,0.5,0.5,0.6,0.2,0.55
+S1-418,human,peerread_iclr_2017,peerread_iclr_2017:412,0,"A layer wise optimization for CNNs with ReLU activations and max-pooling is proposed and shown to correspond to a series of latent structured SVM problems. Using CCCP style optimization a monotonic decrease of the overall objective function can be guaranteed.
+
+Summary:
+———
+I think the discussed insights are very interesting but not presented convincingly. Firstly, claims are emphasized which are often violated in practice (e.g., no convergence guarantees due to mini-batches), statements could be validated more convincingly (e.g., is monotone convergence a curse or a blessing), the experimental evaluation should be extended. In summary, I think the paper requires some more attention to form a compelling story.
+
+Quality: I think some of the techniques could be described more carefully to better convey the intuition. At times apples are compared to oranges, e.g., back propagation is contrasted with CCCP.
+Clarity: Some of the derivations and intuitions could be explained in more detail.
+Originality: The suggested idea is reasonable albeit heuristics are required.
+Significance: Since the experimental setup is somewhat limited according to my opinion, significance is hard to judge at this point in time.
+
+Details:
+————
+1. I think the provided guarantees for the optimization procedure are certainly convenient theoretically but their practical relevance still needs to be demonstrated more convincingly, e.g., mini-batch optimization alleviates any form of monotonic decrease. Hence the emphasize in the paper is somewhat misguided according to my opinion and given he current experimental evaluation.
+
+2. In spirit similar is work by B. Amos and J. Kolter, Input-Convex Deep Networks (",0.55,0.3,0.25,0.45,0.35,0.65,0.05,0.3
+S1-419,human,peerread_iclr_2017,peerread_iclr_2017:375,0,"This paper proposes a simple way to reweight the word embedding in the simple composition function for sentence representation. This paper also shows the connection between this new weighting scheme and some previous work.
+
+Here are some comments on technical details:
+
+- The word ""discourse"" is confusing. I am not sure whether the words ""discourse"" in ""discourse vector c_s"" and the one in ""most frequent discourse"" have the same meaning.
+- Is there any justification about $c_0$ related to syntac?
+- Not sure what thie line means: ""In fact the new model was discovered by our detecting the common component c0 in existing embeddings."" in section ""Computing the sentence embedding""
+- Is there any explanation about the results on sentiment in Table 2?",0.2,0.1,0.05,0.4,0.2,0.3,0.3,0.15
+S1-420,human,peerread_iclr_2017,peerread_iclr_2017:732,0,"While this paper has some decent accuracy numbers, it is hard to argue for acceptance given the following:
+
+1) motivation based on the incorrect assumption that the Paragraph Vector wouldn't work on unseen data
+2) Numerous basic formatting and Bibtex citation issues.
+
+Lack of novelty of yet another standard directed LDA-like bag of words/bigram model.",0.1,0.5,0.05,0.3,0.35,0.6,0.7,0.1
+S1-421,human,peerread_iclr_2017,peerread_iclr_2017:697,0,"This paper presents a principled optimization method for SGNS (word2vec).
+
+While the proposed method is elegant from a theoretical perspective, I am not sure what the tangible benefits of this approach are. For example, does using Riemannian optimization allow the model to converge faster than the alternatives? The evaluation doesn't show a dramatic advantage to RO-SGNS; the 1% difference on the word similarity benchmarks is within the range of hyperparameter effects (see ""Improving Distributional Similarity with Lessons Learned from Word Embeddings"", (Levy et al., 2015)). The theoretical connection to Riemannian optimization is nice though, and it might be useful for understanding related methods in the future.",0.05,0.2,0.55,0.5,0.15,0.4,0.1,0.05
+S1-422,human,peerread_iclr_2017,peerread_iclr_2017:563,0,"This paper proposes b-GAN, which trains a discriminator by estimating density ratio that minimizes Bregman divergence. The authors also discuss how b-GANs relate to f-GAN and the original GAN work, providing a unifying view through the lens of density ratio estimation. 
+
+Note that the unifying view applies only to GAN variants which optimize density ratios. In general, GANs which use MMD in the discriminator step do not fit in the b-GAN framework except for special choices of the kernel. 
+
+I was a bit confused about the dual relationship between f-GAN and b-GAN. Are the conditions on the function f the same in both cases? If so, what's the difference between f-GAN and b-GAN (other than the fact that the former has been derived using f-divergence and the latter has been derived using Bregman divergence)?
+
+One of the original claims was that b-GANs optimize f-divergence directly as opposed to f-GAN and GAN. However, in practice, the authors optimize an approximation to the f-divergence; the quality of the approximation is not quantified anywhere, so b-GAN doesn't seem more principled than f-GAN and GAN.
+
+The experiments left me a bit confused and were not very illuminating on the choice of f. 
+
+Overall, I liked the connections to the density ratio estimation literature. The appendix seems like a scattered collection right now. Some re-writing of the text would significantly improve this paper.",0.1,0.15,0.25,0.45,0.2,0.65,0.2,0.1
+S1-423,human,peerread_iclr_2017,peerread_iclr_2017:487,0,"Experimental results look reasonable, validated on 3 tasks. 
+References could be improved, for example I would rather see
+Rumelhart's paper cited for back-propagation than the Deep Learning book.",0.05,0.2,0.1,0.5,0.2,0.4,0.1,0.05
+S1-424,human,peerread_conll_2016,peerread_conll_2016:86,0,"No details are provided on the methods used in this paper to produce the
+results, due to issues of 'non-disclosure restrictions'.  If the reader doesn't
+know the learning algorithm or the training data (or other resources made use
+of in the approach), then there is nothing in the paper to help with the
+reader's own sentiment analysis methods, which is why we share research.  This
+is not a research paper, hence does not belong in this conference.  Perhaps a
+submission to a demo session somewhere would be a good idea.  Even with a demo
+paper, however, you would need to share more details about the methods used
+than you do here.",0.05,0.15,0.05,0.6,0.2,0.55,0.75,0.25
+S1-425,human,peerread_iclr_2017,peerread_iclr_2017:739,0,"The authors present here a new algorithm for the effective calculation of polynomial features on Sparse Matrices. The key idea is to use a proper mapping between matrices and their polynomial versions, in order to derive an effective CSR expansion algorithm. The authors analyse the time complexity in a convincing way with experiments.
+
+Overall, the algorithm is definitely interesting, quite simple and nice, with many possible applications. The paper is however very superficial in terms of experiments, or applications of the proposed scheme. Most importantly, the fit with the main scope of ICLR is far from obvious with this work, that should probably re-submitted to better targets.",0.05,0.35,0.55,0.6,0.45,0.75,0.7,0.1
+S1-426,human,peerread_acl_2017,peerread_acl_2017:614,0,"Strengths:
+The paper presents a new method that exploits word senses to improve the task
+of lexical substitutability.  Results show improvements over prior methods.
+
+Weaknesses:
+As a reader of a ACL paper, I usually ask myself what important insight can I
+take away from the paper, and from a big picture point of view, what does the
+paper add to the fields of natural language processing and computational
+linguistics.  How does the task of lexical substitutability in general and this
+paper in particular help either in improving an NLP system or provide insight
+about language?  I can't find a good answer answer to either question after
+reading this paper.
+
+As a practitioner who wants to improve natural language understanding system, I
+am more focused on the first question -- does the lexical substitutability task
+and the improved results compared to prior work presented here help any end
+application?  Given the current state of high performing systems, any discrete
+clustering of words (or longer utterances) often break down when compared to
+continuous representations words (see all the papers that utilitize discrete
+lexical semantics to achieve a task versus words' distributed representations
+used as an input to the same task; e.g. machine translation, question
+answering, sentiment analysis, text classification and so forth).  How do the
+authors motivate work on lexical substitutability given that discrete lexical
+semantic representations often don't work well?  The introduction cites a few
+papers from several years back that are mostly set up in small data scenarios,
+and given that this word is based on English, I don't see why one would use
+this method for any task.  I would be eager to see the authors' responses to
+this general question of mine.
+
+As a minor point, to further motivate this, consider the substitutes presented
+in Table 1.
+1. Tasha snatched it from him to rip away the paper.
+2. Tasha snatched it from him to rip away the sheet.
+
+To me, these two sentences have varying meanings -- what if he was holding on
+to a paper bag?  In that scenario, can the word ""paper"" be substituted by
+""sheet""?  At least, in my understanding, it cannot.  Hence, there is so much
+subjectivity in this task that lexical substitutes can completely alter the
+semantics of the original sentence.
+
+Minor point(s):
+ - Citations in Section 3.1.4 are missing.
+
+Addition: I have read the author response and I am sticking to my earlier
+evaluation of the paper.",0.5,0.15,0.1,0.35,0.3,0.65,0.05,0.2
+S1-427,human,peerread_iclr_2017,peerread_iclr_2017:493,0,"The paper proposes an alternative to conditional max. log likelihood for training discriminative classifiers. The argument is that the conditional log. likelihood is an upper bound of the Bayes error which becomes lousy during training. The paper then proposes better bounds computed and optimized in an iterative algorithm. Extensions of this idea are developed for regularized losses and a weak form of policy learning. Tests are performed on different datasets.
+
+An interesting aspect of the contribution is to revisit a well-accepted methodology for training classifiers. The idea looks fine and some of the results seem to validate it. This is however still a preliminary work and one would like to see the ideas pushed further. Globally, the paper lacks coherence and depth: the part on policy learning is not well connected to the rest of the paper and the link with RL is not motivated in the two examples (ROC optimization and uncertainties). The experimental part needs a rewriting, e.g. I did not find a legend for identifying the different curves in the figures, which makes difficult to appreciate the results.",0.1,0.2,0.3,0.6,0.3,0.6,0.5,0.1
+S1-428,human,peerread_iclr_2017,peerread_iclr_2017:661,0,"The paper proposes a model that aims at learning to label nodes of graph in a semi-supervised setting. The idea of the model is based on the use of the graph structure to regularize the representations learned at the node levels. Experimental results are provided on different tasks
+
+The underlying idea of this paper (graph regularization) has been already explored in different papers – e.g 'Learning latent representations of nodes for classifying in heterogeneous social networks' [Jacob et al. 2014],   [Weston et al 2012] where a real graph structure is used instead of a built one. The experiments lack of strong comparisons with other graph models (e.g Iterative Classification, 'Learning from labeled and unlabeled data on a directed graph', ...). So the novelty of the paper and the experimental protocol are not strong enough to accpet the paper.
+
+Pros:
+* Learning over graph is an important topic
+
+Cons:
+* Many existing approaches have already exploited the same types of ideas, resulting in very close models
+* Lack of comparison w.r.t existing models",0.55,0.45,0.2,0.5,0.35,0.55,0.75,0.4
+S1-429,human,peerread_iclr_2017,peerread_iclr_2017:463,0,"The paper addressed the erroneous label problem for supervised training. The problem is well formulated and the presented solution is novel. 
+
+The experimental justification is limited. The effectiveness of the proposed method is hard to gauge, especially how to scale the proposed method to large number of classification targets and whether it is still effective.
+
+For example, it would be interesting to see whether the proposed method is better than training with only less but high quality data. 
+
+From Figure 2, it seems with more data, the proposed method tends to behave very well when the noise fraction is below a threshold and dramatically degrades once passing that threshold. Analysis and justification of this behavior whether it is just by chance or an expected one of the method would be very useful.",0.1,0.2,0.3,0.5,0.3,0.6,0.6,0.1
+S1-430,human,peerread_iclr_2017,peerread_iclr_2017:793,0,"This paper proposes to leverage ""surprisal"" as top-down signal in RNN. More specifically author uses the error corresponding to the previous prediction as an extra input at the current timestep in a LSTM.
+
+The general idea of suprising-driven feedback is interesting for online prediction task. It is a simple enough idea that seems to bring some significant improvements. However, the paper in its current form has some important flaws.
+
+- Overall, the paper writing could be improved. In particular, section 2.4 and 2.5 is composed mostly by the equations of the forward and backward propagation of feedback RNN and feedback LSTM. However, author provides no analysis along with those equations. It is therefore not clear what insight the author tries to express in those sections. In addition, feedback RNN is not evaluated in the experimental section, so it is not clear why feedback RNN is described.
+
+- The experimental evaluation is limited. Only one dataset enwik8 is explored. I think it is necessary to try the idea on different datasets to see if feedback LSTM sees some consistent improvements.
+Also, author claims state-of-art on enwik8, but hypernetwork, already cited in the paper, achieves better results (1.34 BPC, table 4 in the hypernetworks paper).
+
+- Author only compares to methods that do not use last prediction error as extra signal. I would argue that a comparison with dynamic evaluation would be more fair. 
+ Feedback LSTM uses prediction error as extra input in the forward prop, while dynamic evaluation  backprop it through the network and change the weight accordingly. Also they don't propagate the prediction error in the same way, they both leverage ""extra"" supervised information through the prediction errors.
+
+
+In summary:
+Pros: 
+- Interesting idea
+- Seems to improve performances
+
+Cons:
+- Paper writing
+- Weak evaluation (only one dataset)
+- Compare only with approaches that does not use the last-timestep error signal",0.55,0.35,0.45,0.5,0.3,0.4,0.35,0.3
+S1-431,human,peerread_iclr_2017,peerread_iclr_2017:341,0,"This paper proposed a novel adversarial framework to train a model from demonstrations in a third-person perspective, to perform the task in the first-person view. Here the adversarial training is used to extract a novice-expert (or third-person/first-person) independent feature so that the agent can use to perform the same policy in a different view point.
+
+While the idea is quite elegant and novel (I enjoy reading it), more experiments are needed to justify the approach. Probably the most important issue is that there is no baseline, e.g., what if we train the model with the image from the same viewpoint? It should be better than the proposed approach but how close are they? How the performance changes when we gradually change the viewpoint from third-person to first-person? Another important question is that maybe the network just blindly remembers the policy, in this case, the extracted feature could be artifacts of the input image that implicitly counts the time tick in some way (and thus domain-agonistic), but can still perform reasonable policy. Since the experiments are conduct in a synthetic environment, this might happen. An easy check is to run the algorithm on multiple viewpoint and/or with blurred/differently rendered images, and/or with random initial conditions.
+
+Other ablation analysis is also needed. For example, I am not fully convinced by the gradient flipping trick used in Eqn. 5, and in the experiments there is no ablation analysis for that (GAN/EM style training versus gradient flipping trick). For the experiments, Fig. 4,5,6 does not have error bars and is not very convincing.",0.1,0.3,0.2,0.4,0.3,0.4,0.2,0.2
+S1-432,human,peerread_iclr_2017,peerread_iclr_2017:554,0,"This paper combines DRQN with eligibility traces, and also experiment with the Adam optimizer for optimizing the q-network. This direction is worth exploring, and the experiments demonstrate the benefit from using eligibility traces and Adam on two Atari games. The methods themselves are not novel. Thus, the primary contributions are (1) applying eligibility traces and Adam to DRQN and (2) the experimental evaluation. The paper is well-written and easy to understand.
+
+The experiments provide quantitative results and detailed qualitative intuition for how and why the methods perform as they do. However, with only two Atari games in the results, it is difficult to tell how well it the method would perform more generally. Showing results on several more games and/or other domains would significantly improve the paper. Showing error bars from multiple random seeds would also improve the paper.",0.1,0.55,0.5,0.7,0.45,0.65,0.75,0.2
+S1-433,human,peerread_iclr_2017,peerread_iclr_2017:677,0,"This paper studies the graph embedding problem by using the encoder-decoder method. The experimental study on real network data sets show the features extracted by the proposed model is good for classification.
+
+Strong points of this paper:
+  1. The idea of using the methods from natural language processing to graph mining is quite interesting.
+  2. The organization of the paper is clear
+
+Weak points of this paper:
+  1. Comparisons with state-of-art methods (Graph Kernels) is missing. 
+  2. The problem is not well motivated, are there any application of this. What is the different from the graph kernel methods? The comparison with graph kernel is missing. 
+  3. Need more experiment to demonstrate the power of their feature extraction methods. (Clustering, Search, Prediction etc.)
+  4. Presentation of the paper is weak. There are lots of typos and unclear statements. 
+  5. The author mentioned about the graph kernel things, but in the experiment they didn't compare them. Also, only compare the classification accuracy by using the proposed method is not enough.",0.75,0.65,0.35,0.45,0.55,0.72,0.78,0.6
+S1-434,human,peerread_acl_2017,peerread_acl_2017:699,0,"- Strengths:
+
+Novel model.  I particularly like the ability to generate keyphrases not
+present in the source text.
+
+- Weaknesses:
+
+ Needs to be explicit whether all evaluated models are trained and tested on
+the same data sets.  Exposition of the copy mechanism not quite
+clear/convincing.
+
+- General Discussion:
+
+This paper presents a supervised neural network approach for keyphrase
+generation.  The model uses an encoder-decoder architecture that
+first encodes input text with a RNN, then uses an attention mechanism to
+generate keyphrases from
+the hidden states.  There is also a more advanced variant of the
+decoder which has an attention mechanism that conditions on the
+keyphrase generated in the previous time step.
+
+The model is interesting and novel. And I think the ability to
+generate keyphrases not in the source text is particularly
+appealing.  My main concern is with the evaluation:  Are all
+evaluated models trained with the same amount of data and evaluated
+on the same test sets?              It's not very clear.  For example, on the
+NUS data set, Section 4.2 line 464 says that the supervised baselines
+are evaluated with cross validation.
+
+Other comments:
+
+The paper is mostly clearly written and easy to follow.  However,
+some parts are unclear:
+
+- Absent keyphrases vs OOV.  I think there is a need to distinguish
+  between the two, and the usage meaning of OOV should be consistent.  The RNN
+models
+  use the most frequent 50000 words as the vocabulary (Section 3.4
+  line 372, Section 5.1 line 568), so I suppose OOV are words not in
+  this 50K vocabulary.              In line 568, do you mean OOV or absent
+  words/keyphrases?  Speaking of this, I'm wondering how many
+  keyphrases fall outside of this 50K?              The use of ""unknown words""
+  in line 380 is also ambiguous.  I think it's probably clearer to say that
+ the RNN models can generate words not present in the source text as long as
+they appear
+somewhere else in the corpus (and the 50K vocabulary)
+
+- Exposition of the copy mechanism (section 3.4).  This mechanism has a
+  more specific locality than the attention model in basic RNN model.
+  However, I find the explanation of the intuition misleading.              If I
+  understand correctly, the ""copy mechanism"" is conditioned on the
+  source text locations that matches the keyphrase in the previous
+  time step y_{t-1}.  So maybe it has a higher tendency to generate n-grams
+seen source text (Figure 1).  I buy the argument that the more sophisticated
+  attention model probably makes CopyRNN better than the RNN
+  overall, but why is the former model particularly better for absent
+  keyphrases?  It is as if both models perform equally well on present
+keyphrases.
+
+- How are the word embeddings initialized?",0.65,0.2,0.3,0.35,0.25,0.2,0.15,0.2
+S1-435,human,peerread_iclr_2017,peerread_iclr_2017:738,0,"The findings of applying sparsity in the backward gradients for training LSTMs is interesting. 
+
+But the paper seems incomplete without the proper experimental justification. Only the validation loss is reported which is definitely insufficient. Proper testing results and commonly reported evaluation criterion needs to be included to support the claim of no degradation when applying the proposed sparsity technique. 
+
+Also actual justification of the gains in terms of speed and efficiency would make the paper much stronger.",0.05,0.45,0.25,0.6,0.4,0.65,0.7,0.15

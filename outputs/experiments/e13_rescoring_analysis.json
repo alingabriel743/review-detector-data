@@ -1,0 +1,1196 @@
+{
+  "n_sampled": 436,
+  "n_common": 400,
+  "n_by_stratum": {
+    "adversarial_bedrock_claude": 100,
+    "human": 100,
+    "adversarial_gpt": 100,
+    "genreview_ai_neutral": 100
+  },
+  "agreement": {
+    "claude_vs_gemini": {
+      "overall": {
+        "standardized_structure": {
+          "n": 400,
+          "icc2_1": 0.9632030823398976,
+          "icc3_1": 0.9861528286813108,
+          "pearson": 0.9866887928053439,
+          "spearman": 0.8336573584665761,
+          "mean_abs_diff": 0.08172499999999999
+        },
+        "predictable_criticism": {
+          "n": 400,
+          "icc2_1": 0.8327418851714402,
+          "icc3_1": 0.9222376291132578,
+          "pearson": 0.9333849588859886,
+          "spearman": 0.7964154892823226,
+          "mean_abs_diff": 0.124325
+        },
+        "excessive_balance": {
+          "n": 400,
+          "icc2_1": 0.7637714929209886,
+          "icc3_1": 0.8727742286232828,
+          "pearson": 0.8728271344841523,
+          "spearman": 0.7255843185803773,
+          "mean_abs_diff": 0.13837500000000003
+        },
+        "linguistic_homogeneity": {
+          "n": 400,
+          "icc2_1": 0.8320744720654673,
+          "icc3_1": 0.8328769693305487,
+          "pearson": 0.8537648960342982,
+          "spearman": 0.6218561064835391,
+          "mean_abs_diff": 0.1142
+        },
+        "generic_domain_language": {
+          "n": 400,
+          "icc2_1": 0.93839816581613,
+          "icc3_1": 0.959900250463211,
+          "pearson": 0.9637923487919005,
+          "spearman": 0.7687855196594054,
+          "mean_abs_diff": 0.08070000000000001
+        },
+        "conceptual_feedback": {
+          "n": 400,
+          "icc2_1": 0.8818538820296287,
+          "icc3_1": 0.8829230986361511,
+          "pearson": 0.9429835354882234,
+          "spearman": 0.8730554972221701,
+          "mean_abs_diff": 0.11974999999999998
+        },
+        "absence_personal_signals": {
+          "n": 400,
+          "icc2_1": 0.9771563501380313,
+          "icc3_1": 0.9822675108595851,
+          "pearson": 0.987606872083172,
+          "spearman": 0.9179230591322551,
+          "mean_abs_diff": 0.055874999999999994
+        },
+        "repetition_patterns": {
+          "n": 400,
+          "icc2_1": 0.9219313937593853,
+          "icc3_1": 0.9592990034207933,
+          "pearson": 0.9698473236287166,
+          "spearman": 0.7675706955662406,
+          "mean_abs_diff": 0.088025
+        }
+      },
+      "adversarial_bedrock_claude": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.06097439887637396,
+          "icc3_1": 0.18165731711908434,
+          "pearson": 0.2364985553203585,
+          "spearman": 0.22854288782239432,
+          "mean_abs_diff": 0.0864
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.14081228408664062,
+          "icc3_1": 0.41590214067278286,
+          "pearson": 0.4841678447828682,
+          "spearman": 0.49485303677320874,
+          "mean_abs_diff": 0.13699999999999998
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.08117067674089874,
+          "icc3_1": 0.2502675455602945,
+          "pearson": 0.28955365334524175,
+          "spearman": 0.22529649267955584,
+          "mean_abs_diff": 0.1855
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.10944992947813834,
+          "icc3_1": 0.12785744797705495,
+          "pearson": 0.20651346552157807,
+          "spearman": 0.19787873353015642,
+          "mean_abs_diff": 0.1065
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.09189438252563377,
+          "icc3_1": 0.16087441040792,
+          "pearson": 0.21164950794267487,
+          "spearman": 0.23889554819808625,
+          "mean_abs_diff": 0.0718
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.30701742509375984,
+          "icc3_1": 0.46798060055721824,
+          "pearson": 0.4825246877639384,
+          "spearman": 0.43180509718141524,
+          "mean_abs_diff": 0.0965
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.04131697869593294,
+          "icc3_1": 0.050028951939779985,
+          "pearson": 0.08115366921257368,
+          "spearman": 0.14328664932275928,
+          "mean_abs_diff": 0.013399999999999999
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.037559524080766,
+          "icc3_1": 0.08602626376906597,
+          "pearson": 0.14933202872338858,
+          "spearman": 0.17791107268884127,
+          "mean_abs_diff": 0.07929999999999998
+        }
+      },
+      "human": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.9553383912432521,
+          "icc3_1": 0.9652834884057568,
+          "pearson": 0.9660097590213608,
+          "spearman": 0.9256816414134408,
+          "mean_abs_diff": 0.057999999999999996
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.7497711008946082,
+          "icc3_1": 0.7624496198627091,
+          "pearson": 0.812740009995012,
+          "spearman": 0.7886493128011176,
+          "mean_abs_diff": 0.0793
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.7335720560924347,
+          "icc3_1": 0.7363233504861196,
+          "pearson": 0.7424529808530544,
+          "spearman": 0.7486373200606627,
+          "mean_abs_diff": 0.08600000000000002
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.2576613124280465,
+          "icc3_1": 0.539712918660287,
+          "pearson": 0.543327163921868,
+          "spearman": 0.5063083702171735,
+          "mean_abs_diff": 0.1505
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.7319645534126128,
+          "icc3_1": 0.7324570330963812,
+          "pearson": 0.7841410759989278,
+          "spearman": 0.7296425539481106,
+          "mean_abs_diff": 0.08020000000000001
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.6867859274924463,
+          "icc3_1": 0.6897294831149632,
+          "pearson": 0.8026056151078242,
+          "spearman": 0.8077754717488219,
+          "mean_abs_diff": 0.1523
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.888360945691359,
+          "icc3_1": 0.8969886112627794,
+          "pearson": 0.9066431414051833,
+          "spearman": 0.9099493935293885,
+          "mean_abs_diff": 0.10069999999999998
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.7182323456273727,
+          "icc3_1": 0.7406680934624804,
+          "pearson": 0.7697850106975881,
+          "spearman": 0.6417374681690124,
+          "mean_abs_diff": 0.07120000000000001
+        }
+      },
+      "adversarial_gpt": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.0033471510595020626,
+          "icc3_1": 0.016199376947040572,
+          "pearson": 0.034155694143969205,
+          "spearman": 0.026729740354079413,
+          "mean_abs_diff": 0.079
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.15403637756397678,
+          "icc3_1": 0.47296097716862556,
+          "pearson": 0.561373398867909,
+          "spearman": 0.5623863500470595,
+          "mean_abs_diff": 0.12149999999999998
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.05467323335731284,
+          "icc3_1": 0.2329761312128277,
+          "pearson": 0.30216475203269144,
+          "spearman": 0.26682071467705554,
+          "mean_abs_diff": 0.17750000000000005
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": -0.15377744185247585,
+          "icc3_1": -0.16024389021439867,
+          "pearson": -0.23434157718959384,
+          "spearman": -0.24443451868829333,
+          "mean_abs_diff": 0.08730000000000002
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.0621569620784788,
+          "icc3_1": 0.1326625508409059,
+          "pearson": 0.1468732759231432,
+          "spearman": 0.16155578700777024,
+          "mean_abs_diff": 0.0666
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.20928806224200708,
+          "icc3_1": 0.5050912432279605,
+          "pearson": 0.5135852899347287,
+          "spearman": 0.4920541842826888,
+          "mean_abs_diff": 0.12239999999999998
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.02813928948294068,
+          "icc3_1": 0.03837599755789112,
+          "pearson": 0.04093535145756558,
+          "spearman": 0.04639725572965617,
+          "mean_abs_diff": 0.0103
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": -0.0008468745037844008,
+          "icc3_1": -0.0024615384615382717,
+          "pearson": -0.004024991703529275,
+          "spearman": 0.018396553923267642,
+          "mean_abs_diff": 0.058199999999999995
+        }
+      },
+      "genreview_ai_neutral": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.06754221388367497,
+          "icc3_1": 0.34219875180028825,
+          "pearson": 0.8946391894888117,
+          "spearman": 0.3472276348413327,
+          "mean_abs_diff": 0.10349999999999998
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.3980039671873104,
+          "icc3_1": 0.7872190535946199,
+          "pearson": 0.8133570945098765,
+          "spearman": 0.6199886644072883,
+          "mean_abs_diff": 0.1595
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.4669357273499423,
+          "icc3_1": 0.8467222921304811,
+          "pearson": 0.8476112095653141,
+          "spearman": 0.5378853736310524,
+          "mean_abs_diff": 0.1045
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.013398792857254038,
+          "icc3_1": 0.19928431361687496,
+          "pearson": 0.19964522586485528,
+          "spearman": 0.21768189796210782,
+          "mean_abs_diff": 0.11250000000000006
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.0810843740481253,
+          "icc3_1": 0.28052729397788906,
+          "pearson": 0.33120404389497576,
+          "spearman": 0.36197761065999307,
+          "mean_abs_diff": 0.1042
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.030725966045202818,
+          "icc3_1": 0.14392276187908432,
+          "pearson": 0.22647633914763127,
+          "spearman": 0.1739428961326417,
+          "mean_abs_diff": 0.10779999999999994
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.0016284540277518135,
+          "icc3_1": 0.02915036090094955,
+          "pearson": 0.033304578123472026,
+          "spearman": 0.06454125058771303,
+          "mean_abs_diff": 0.09909999999999997
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.23089986750507052,
+          "icc3_1": 0.7136498729933464,
+          "pearson": 0.7143510117277053,
+          "spearman": 0.3989484822739264,
+          "mean_abs_diff": 0.14340000000000003
+        }
+      }
+    },
+    "claude_vs_gpt": {
+      "overall": {
+        "standardized_structure": {
+          "n": 400,
+          "icc2_1": 0.9580335041153122,
+          "icc3_1": 0.979078704241187,
+          "pearson": 0.9890460278967785,
+          "spearman": 0.8544575733690629,
+          "mean_abs_diff": 0.08620000000000001
+        },
+        "predictable_criticism": {
+          "n": 400,
+          "icc2_1": 0.8188018761193336,
+          "icc3_1": 0.905278861157119,
+          "pearson": 0.9345068659503502,
+          "spearman": 0.7775986700327913,
+          "mean_abs_diff": 0.13595000000000002
+        },
+        "excessive_balance": {
+          "n": 400,
+          "icc2_1": 0.6567474569004158,
+          "icc3_1": 0.8063610851620042,
+          "pearson": 0.8065243706588987,
+          "spearman": 0.7470517133551424,
+          "mean_abs_diff": 0.16862499999999997
+        },
+        "linguistic_homogeneity": {
+          "n": 400,
+          "icc2_1": 0.8230171887983857,
+          "icc3_1": 0.8921254920804063,
+          "pearson": 0.8976939610610606,
+          "spearman": 0.6960506409595364,
+          "mean_abs_diff": 0.122
+        },
+        "generic_domain_language": {
+          "n": 400,
+          "icc2_1": 0.9465184995744363,
+          "icc3_1": 0.9601485624478108,
+          "pearson": 0.9604539000624546,
+          "spearman": 0.7191218674118077,
+          "mean_abs_diff": 0.077325
+        },
+        "conceptual_feedback": {
+          "n": 400,
+          "icc2_1": 0.8695748753536022,
+          "icc3_1": 0.8723979473055021,
+          "pearson": 0.9390960066558132,
+          "spearman": 0.8991785361478787,
+          "mean_abs_diff": 0.127825
+        },
+        "absence_personal_signals": {
+          "n": 400,
+          "icc2_1": 0.9755864739377021,
+          "icc3_1": 0.9788617759332239,
+          "pearson": 0.9890968257022434,
+          "spearman": 0.9230102026347493,
+          "mean_abs_diff": 0.06455
+        },
+        "repetition_patterns": {
+          "n": 400,
+          "icc2_1": 0.8120073631470782,
+          "icc3_1": 0.9502642256230743,
+          "pearson": 0.9586466232268969,
+          "spearman": 0.7651427337298711,
+          "mean_abs_diff": 0.16295
+        }
+      },
+      "adversarial_bedrock_claude": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.12184042925684392,
+          "icc3_1": 0.26496312810838624,
+          "pearson": 0.31510784799613845,
+          "spearman": 0.28799767814432364,
+          "mean_abs_diff": 0.062400000000000004
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.12862115064104412,
+          "icc3_1": 0.4182020884573159,
+          "pearson": 0.48540644411262507,
+          "spearman": 0.5007257602569121,
+          "mean_abs_diff": 0.14640000000000003
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.09673041069052546,
+          "icc3_1": 0.36218852214623576,
+          "pearson": 0.43545297998906907,
+          "spearman": 0.3900823566893842,
+          "mean_abs_diff": 0.22550000000000003
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.0729305567867404,
+          "icc3_1": 0.16520395006113758,
+          "pearson": 0.21145763801898504,
+          "spearman": 0.16663055013499795,
+          "mean_abs_diff": 0.1277
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.09997082762538566,
+          "icc3_1": 0.2545059717698155,
+          "pearson": 0.30023880246054413,
+          "spearman": 0.2727029930450561,
+          "mean_abs_diff": 0.08740000000000002
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.4431830541795808,
+          "icc3_1": 0.484749697573472,
+          "pearson": 0.5563181228557068,
+          "spearman": 0.5788633261437522,
+          "mean_abs_diff": 0.0894
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.09121770768317405,
+          "icc3_1": 0.23888689550691702,
+          "pearson": 0.262488878948729,
+          "spearman": 0.4051254213501744,
+          "mean_abs_diff": 0.021699999999999994
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.017664156304846447,
+          "icc3_1": 0.09222191696698395,
+          "pearson": 0.1799118751639274,
+          "spearman": 0.21727137328999652,
+          "mean_abs_diff": 0.16259999999999997
+        }
+      },
+      "human": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.9027224072645895,
+          "icc3_1": 0.9336257205321288,
+          "pearson": 0.9691375733059482,
+          "spearman": 0.9233963938959721,
+          "mean_abs_diff": 0.10969999999999999
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.7896871188419151,
+          "icc3_1": 0.7896789363302597,
+          "pearson": 0.8359427292520962,
+          "spearman": 0.8283520182895144,
+          "mean_abs_diff": 0.07529999999999999
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.7559064076860922,
+          "icc3_1": 0.7885133945115392,
+          "pearson": 0.7948132818506413,
+          "spearman": 0.7866067942404542,
+          "mean_abs_diff": 0.09260000000000002
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.5634218829334097,
+          "icc3_1": 0.5640469697152926,
+          "pearson": 0.5961353823126698,
+          "spearman": 0.5413139656772331,
+          "mean_abs_diff": 0.0877
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.754397768416641,
+          "icc3_1": 0.765768858169526,
+          "pearson": 0.795893409654409,
+          "spearman": 0.7654532793038603,
+          "mean_abs_diff": 0.0803
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.6372331571007136,
+          "icc3_1": 0.7162545898871421,
+          "pearson": 0.814777126812223,
+          "spearman": 0.8277782126979994,
+          "mean_abs_diff": 0.1667
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.8770777685716614,
+          "icc3_1": 0.9114349875203026,
+          "pearson": 0.9252962266145743,
+          "spearman": 0.9257419604445031,
+          "mean_abs_diff": 0.10949999999999999
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.5156250612728278,
+          "icc3_1": 0.7007080748161227,
+          "pearson": 0.7984007241419562,
+          "spearman": 0.6679540362009255,
+          "mean_abs_diff": 0.1483
+        }
+      },
+      "adversarial_gpt": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.03925653818740045,
+          "icc3_1": 0.09193159057059204,
+          "pearson": 0.13982599977902335,
+          "spearman": 0.15773223512625215,
+          "mean_abs_diff": 0.03399999999999999
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.14830588903089564,
+          "icc3_1": 0.44559591120670444,
+          "pearson": 0.4890188066360387,
+          "spearman": 0.46390934657892313,
+          "mean_abs_diff": 0.10610000000000003
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.05397118286278701,
+          "icc3_1": 0.30726825347686987,
+          "pearson": 0.4630924535295785,
+          "spearman": 0.44457414830619135,
+          "mean_abs_diff": 0.2556
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": -0.04620353083989917,
+          "icc3_1": -0.1330280288428712,
+          "pearson": -0.1597723284593152,
+          "spearman": -0.15459696151378022,
+          "mean_abs_diff": 0.1266
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.08602104804259574,
+          "icc3_1": 0.23307068466314232,
+          "pearson": 0.24178633350685141,
+          "spearman": 0.23790922599434555,
+          "mean_abs_diff": 0.0714
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.2879959094053596,
+          "icc3_1": 0.5445067530210883,
+          "pearson": 0.5880852026176133,
+          "spearman": 0.5672052898365831,
+          "mean_abs_diff": 0.11699999999999998
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.024708935173490792,
+          "icc3_1": 0.10573899371069184,
+          "pearson": 0.12369239886646835,
+          "spearman": 0.20640257088537617,
+          "mean_abs_diff": 0.026600000000000002
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.002703357004519058,
+          "icc3_1": 0.015286333561487682,
+          "pearson": 0.03813275544369148,
+          "spearman": 0.032294580366167065,
+          "mean_abs_diff": 0.14079999999999998
+        }
+      },
+      "genreview_ai_neutral": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.13187600883292933,
+          "icc3_1": 0.8260185617799845,
+          "pearson": 0.8949868471528512,
+          "spearman": 0.2898020085856486,
+          "mean_abs_diff": 0.13870000000000002
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.3126178034833968,
+          "icc3_1": 0.7057616703517264,
+          "pearson": 0.7933165319735885,
+          "spearman": 0.43255455077895466,
+          "mean_abs_diff": 0.21599999999999997
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.5193087439966271,
+          "icc3_1": 0.6125131677836266,
+          "pearson": 0.7174219109446128,
+          "spearman": 0.578455639951229,
+          "mean_abs_diff": 0.10079999999999999
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.006616034968495709,
+          "icc3_1": 0.23788064548195823,
+          "pearson": 0.2602463369254587,
+          "spearman": 0.28546694297109376,
+          "mean_abs_diff": 0.146
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.3376456599286554,
+          "icc3_1": 0.5213878705160142,
+          "pearson": 0.5215085677653487,
+          "spearman": 0.5587349438982716,
+          "mean_abs_diff": 0.0702
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.03445847867062421,
+          "icc3_1": 0.2333109223152621,
+          "pearson": 0.32119152292199726,
+          "spearman": 0.44088658744750653,
+          "mean_abs_diff": 0.1382
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.010830758668039883,
+          "icc3_1": 0.22208752101990586,
+          "pearson": 0.2984199403147252,
+          "spearman": 0.2708876390700823,
+          "mean_abs_diff": 0.10039999999999998
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.1533139051850615,
+          "icc3_1": 0.767517421100692,
+          "pearson": 0.7677947191206282,
+          "spearman": 0.509958981231782,
+          "mean_abs_diff": 0.20009999999999994
+        }
+      }
+    },
+    "gemini_vs_gpt": {
+      "overall": {
+        "standardized_structure": {
+          "n": 400,
+          "icc2_1": 0.9830725985561309,
+          "icc3_1": 0.9830387007945559,
+          "pearson": 0.9889490357541726,
+          "spearman": 0.9036427274544113,
+          "mean_abs_diff": 0.05402500000000001
+        },
+        "predictable_criticism": {
+          "n": 400,
+          "icc2_1": 0.9706137984276275,
+          "icc3_1": 0.9707614461231853,
+          "pearson": 0.9754369544119317,
+          "spearman": 0.9254099616090449,
+          "mean_abs_diff": 0.05077500000000001
+        },
+        "excessive_balance": {
+          "n": 400,
+          "icc2_1": 0.9081558753783742,
+          "icc3_1": 0.9158479202528306,
+          "pearson": 0.9162918559462895,
+          "spearman": 0.9006407317468671,
+          "mean_abs_diff": 0.07385
+        },
+        "linguistic_homogeneity": {
+          "n": 400,
+          "icc2_1": 0.8957163832711421,
+          "icc3_1": 0.9405522007305932,
+          "pearson": 0.9464388939282723,
+          "spearman": 0.816783110259955,
+          "mean_abs_diff": 0.0968
+        },
+        "generic_domain_language": {
+          "n": 400,
+          "icc2_1": 0.9796221831698146,
+          "icc3_1": 0.9807706927457324,
+          "pearson": 0.9828307455034133,
+          "spearman": 0.8955888277985354,
+          "mean_abs_diff": 0.045225
+        },
+        "conceptual_feedback": {
+          "n": 400,
+          "icc2_1": 0.9740892565042257,
+          "icc3_1": 0.9810107440887245,
+          "pearson": 0.9812437663325779,
+          "spearman": 0.9443558791706933,
+          "mean_abs_diff": 0.05582500000000001
+        },
+        "absence_personal_signals": {
+          "n": 400,
+          "icc2_1": 0.9903035407262227,
+          "icc3_1": 0.9904230434129502,
+          "pearson": 0.9912260353174547,
+          "spearman": 0.9267065236219275,
+          "mean_abs_diff": 0.037975
+        },
+        "repetition_patterns": {
+          "n": 400,
+          "icc2_1": 0.9374400841762762,
+          "icc3_1": 0.9731387306481215,
+          "pearson": 0.9732546355897225,
+          "spearman": 0.8686552754412563,
+          "mean_abs_diff": 0.08557500000000001
+        }
+      },
+      "adversarial_bedrock_claude": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.4988166545894527,
+          "icc3_1": 0.566652947018242,
+          "pearson": 0.573280367662991,
+          "spearman": 0.5896768270897843,
+          "mean_abs_diff": 0.04279999999999999
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.7783637842415502,
+          "icc3_1": 0.7814389656014209,
+          "pearson": 0.781452135060677,
+          "spearman": 0.7699891485272475,
+          "mean_abs_diff": 0.044199999999999996
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.6996633328811551,
+          "icc3_1": 0.7385881979962675,
+          "pearson": 0.7405333890596419,
+          "spearman": 0.7021281020765139,
+          "mean_abs_diff": 0.07519999999999999
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.5558298404317766,
+          "icc3_1": 0.630385701320601,
+          "pearson": 0.6644263514049794,
+          "spearman": 0.5738793520110612,
+          "mean_abs_diff": 0.1066
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.7184533127325209,
+          "icc3_1": 0.7382357173694055,
+          "pearson": 0.7507831198241168,
+          "spearman": 0.7924158759143792,
+          "mean_abs_diff": 0.04179999999999999
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.7926016328930888,
+          "icc3_1": 0.8457758724024683,
+          "pearson": 0.8811573734621221,
+          "spearman": 0.786948510091851,
+          "mean_abs_diff": 0.05310000000000001
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.2060555588602708,
+          "icc3_1": 0.4794463667820069,
+          "pearson": 0.575713962568414,
+          "spearman": 0.4963521925642632,
+          "mean_abs_diff": 0.0327
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.3333780307348781,
+          "icc3_1": 0.5585688481999258,
+          "pearson": 0.5639879436960717,
+          "spearman": 0.4938318450582909,
+          "mean_abs_diff": 0.0897
+        }
+      },
+      "human": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.9493388052669047,
+          "icc3_1": 0.9574889709621774,
+          "pearson": 0.9843130210393757,
+          "spearman": 0.9573907181398393,
+          "mean_abs_diff": 0.0819
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.9384578891726703,
+          "icc3_1": 0.9441866397918911,
+          "pearson": 0.9443866842696749,
+          "spearman": 0.9199144364755648,
+          "mean_abs_diff": 0.049
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.8544472020667494,
+          "icc3_1": 0.8725877670701894,
+          "pearson": 0.901172026996097,
+          "spearman": 0.8989647302742407,
+          "mean_abs_diff": 0.0664
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.4105288052711852,
+          "icc3_1": 0.6771447338605351,
+          "pearson": 0.693608079224635,
+          "spearman": 0.6753679330918119,
+          "mean_abs_diff": 0.1404
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.8918856979733185,
+          "icc3_1": 0.9149165361519425,
+          "pearson": 0.9189536280507667,
+          "spearman": 0.8914881258506222,
+          "mean_abs_diff": 0.0599
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.9021156635935024,
+          "icc3_1": 0.9432176874755295,
+          "pearson": 0.944211760514649,
+          "spearman": 0.9498947615551947,
+          "mean_abs_diff": 0.09659999999999998
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.9394533890846192,
+          "icc3_1": 0.9468856980896112,
+          "pearson": 0.9472462255520679,
+          "spearman": 0.9568949311967121,
+          "mean_abs_diff": 0.0734
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.7167538421420336,
+          "icc3_1": 0.8348923509009312,
+          "pearson": 0.8595847470677327,
+          "spearman": 0.7971359075702696,
+          "mean_abs_diff": 0.11009999999999998
+        }
+      },
+      "adversarial_gpt": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.15014554925693308,
+          "icc3_1": 0.29509453244762396,
+          "pearson": 0.3185927721659533,
+          "spearman": 0.3596193645627463,
+          "mean_abs_diff": 0.052399999999999995
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.677079725704786,
+          "icc3_1": 0.6925078412303808,
+          "pearson": 0.7018801708823685,
+          "spearman": 0.6608691451059743,
+          "mean_abs_diff": 0.04540000000000001
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.5410287983434254,
+          "icc3_1": 0.7041219043624625,
+          "pearson": 0.7206097948813792,
+          "spearman": 0.6908886151702274,
+          "mean_abs_diff": 0.09170000000000002
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.4318583987739483,
+          "icc3_1": 0.6578067825706769,
+          "pearson": 0.6884534783960947,
+          "spearman": 0.5441638320863067,
+          "mean_abs_diff": 0.10510000000000003
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.6415999259293546,
+          "icc3_1": 0.6432974378017081,
+          "pearson": 0.6544804319973452,
+          "spearman": 0.6012892356127462,
+          "mean_abs_diff": 0.031199999999999995
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.8136787730749205,
+          "icc3_1": 0.8182489738562454,
+          "pearson": 0.8371136971190525,
+          "spearman": 0.7190429993608127,
+          "mean_abs_diff": 0.040999999999999995
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": 0.03302495300578691,
+          "icc3_1": 0.36213725648694506,
+          "pearson": 0.37027271903625336,
+          "spearman": 0.3108510508187954,
+          "mean_abs_diff": 0.035300000000000005
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.2716364121515293,
+          "icc3_1": 0.6095368633674794,
+          "pearson": 0.684126979582174,
+          "spearman": 0.6545515885239028,
+          "mean_abs_diff": 0.08500000000000003
+        }
+      },
+      "genreview_ai_neutral": {
+        "standardized_structure": {
+          "n": 100,
+          "icc2_1": 0.26657019051301256,
+          "icc3_1": 0.5352661471404045,
+          "pearson": 0.9769508869180532,
+          "spearman": 0.18889639401256048,
+          "mean_abs_diff": 0.03900000000000004
+        },
+        "predictable_criticism": {
+          "n": 100,
+          "icc2_1": 0.8411190968241187,
+          "icc3_1": 0.8957284662920042,
+          "pearson": 0.9208130683523774,
+          "spearman": 0.6247263064722606,
+          "mean_abs_diff": 0.0645
+        },
+        "excessive_balance": {
+          "n": 100,
+          "icc2_1": 0.6837955046024728,
+          "icc3_1": 0.7117573803281244,
+          "pearson": 0.8146452601060938,
+          "spearman": 0.6480215926889663,
+          "mean_abs_diff": 0.0621
+        },
+        "linguistic_homogeneity": {
+          "n": 100,
+          "icc2_1": 0.0607253239572448,
+          "icc3_1": 0.16277761731754417,
+          "pearson": 0.18275341919280458,
+          "spearman": 0.20418658099117307,
+          "mean_abs_diff": 0.035099999999999965
+        },
+        "generic_domain_language": {
+          "n": 100,
+          "icc2_1": 0.34054789971774363,
+          "icc3_1": 0.4752495435461597,
+          "pearson": 0.5676509983814948,
+          "spearman": 0.5693271824407521,
+          "mean_abs_diff": 0.048
+        },
+        "conceptual_feedback": {
+          "n": 100,
+          "icc2_1": 0.28392409192662904,
+          "icc3_1": 0.5824794609064896,
+          "pearson": 0.5922334441829242,
+          "spearman": 0.35834049347522523,
+          "mean_abs_diff": 0.032600000000000025
+        },
+        "absence_personal_signals": {
+          "n": 100,
+          "icc2_1": -0.11168954093705584,
+          "icc3_1": -0.1112491964859641,
+          "pearson": -0.11561649497524015,
+          "spearman": -0.13866035217304343,
+          "mean_abs_diff": 0.01050000000000001
+        },
+        "repetition_patterns": {
+          "n": 100,
+          "icc2_1": 0.6798536120815131,
+          "icc3_1": 0.9080042080110805,
+          "pearson": 0.9081423591680947,
+          "spearman": 0.6281629766205505,
+          "mean_abs_diff": 0.0575
+        }
+      }
+    }
+  },
+  "agreement_summary_median_icc2": {
+    "claude_vs_gemini": 0.9018926378945069,
+    "claude_vs_gpt": 0.846296032075994,
+    "gemini_vs_gpt": 0.9723515274659267
+  },
+  "agreement_summary_median_spearman": {
+    "claude_vs_gemini": 0.782600504470864,
+    "claude_vs_gpt": 0.7713707018813312,
+    "gemini_vs_gpt": 0.9021417296006392
+  },
+  "self_recognition": {
+    "reference": "mean of gemini & gpt",
+    "mean_abs_dev_claude_generated": 0.10396875,
+    "mean_abs_dev_gpt_generated": 0.09748125,
+    "difference": 0.006487499999999993,
+    "permutation_p": 0.25147485251474855,
+    "mean_signed_dev_by_stratum": {
+      "adversarial_bedrock_claude": -0.08031875,
+      "adversarial_gpt": -0.06308125,
+      "genreview_ai_neutral": -0.12371874999999999,
+      "human": -0.03073125
+    },
+    "mean_abs_dev_by_stratum": {
+      "adversarial_bedrock_claude": 0.10396875,
+      "adversarial_gpt": 0.09748125,
+      "genreview_ai_neutral": 0.12644375,
+      "human": 0.09443125000000001
+    }
+  },
+  "within_extractor_cv_s1": {
+    "claude": {
+      "accuracy": 0.9875,
+      "auc_roc": 0.9924,
+      "f1": 0.991652754590985,
+      "fpr": 0.02,
+      "fnr": 0.01
+    },
+    "gemini": {
+      "accuracy": 0.975,
+      "auc_roc": 0.9964999999999999,
+      "f1": 0.9833887043189369,
+      "fpr": 0.06,
+      "fnr": 0.013333333333333334
+    },
+    "gpt": {
+      "accuracy": 0.985,
+      "auc_roc": 0.9975666666666667,
+      "f1": 0.9899665551839465,
+      "fpr": 0.02,
+      "fnr": 0.013333333333333334
+    }
+  },
+  "transfer_claude_trained_model": {
+    "claude": {
+      "accuracy": 0.99,
+      "auc_roc": 0.9997666666666667,
+      "fpr": 0.0,
+      "fnr": 0.013333333333333334
+    },
+    "gemini": {
+      "accuracy": 0.685,
+      "auc_roc": 0.9246333333333333,
+      "fpr": 0.02,
+      "fnr": 0.41333333333333333
+    },
+    "gpt": {
+      "accuracy": 0.845,
+      "auc_roc": 0.9739333333333333,
+      "fpr": 0.02,
+      "fnr": 0.2
+    }
+  },
+  "stability_gemini_two_passes": {
+    "n": 88,
+    "per_marker": {
+      "standardized_structure": {
+        "icc2_1": 0.9849574659381701,
+        "mean_abs_diff": 0.0409090909090909
+      },
+      "predictable_criticism": {
+        "icc2_1": 0.9387814456174777,
+        "mean_abs_diff": 0.062045454545454556
+      },
+      "excessive_balance": {
+        "icc2_1": 0.8919135626180763,
+        "mean_abs_diff": 0.07693181818181818
+      },
+      "linguistic_homogeneity": {
+        "icc2_1": 0.8681702019021117,
+        "mean_abs_diff": 0.09602272727272726
+      },
+      "generic_domain_language": {
+        "icc2_1": 0.9686438769665394,
+        "mean_abs_diff": 0.05068181818181818
+      },
+      "conceptual_feedback": {
+        "icc2_1": 0.9847557799225239,
+        "mean_abs_diff": 0.039999999999999994
+      },
+      "absence_personal_signals": {
+        "icc2_1": 0.9871083279954183,
+        "mean_abs_diff": 0.029772727272727274
+      },
+      "repetition_patterns": {
+        "icc2_1": 0.9577753573596671,
+        "mean_abs_diff": 0.054431818181818185
+      }
+    }
+  },
+  "polishing_gemini_paired": {
+    "n_pairs": 191,
+    "standardized_structure": {
+      "original": 0.28167539267015707,
+      "polished": 0.2908376963350785,
+      "diff": 0.009162303664921465,
+      "wilcoxon_p": 0.1220585809914653
+    },
+    "predictable_criticism": {
+      "original": 0.24895287958115186,
+      "polished": 0.26335078534031414,
+      "diff": 0.014397905759162307,
+      "wilcoxon_p": 0.007822533608631464
+    },
+    "excessive_balance": {
+      "original": 0.28717277486910997,
+      "polished": 0.3136125654450262,
+      "diff": 0.026439790575916233,
+      "wilcoxon_p": 1.7531467524506357e-06
+    },
+    "linguistic_homogeneity": {
+      "original": 0.3785340314136125,
+      "polished": 0.46832460732984293,
+      "diff": 0.08979057591623035,
+      "wilcoxon_p": 6.952868446174984e-19
+    },
+    "generic_domain_language": {
+      "original": 0.3,
+      "polished": 0.31439790575916227,
+      "diff": 0.014397905759162303,
+      "wilcoxon_p": 0.006913443112648318
+    },
+    "conceptual_feedback": {
+      "original": 0.5345549738219896,
+      "polished": 0.5392670157068062,
+      "diff": 0.004712041884816754,
+      "wilcoxon_p": 0.5665787052840786
+    },
+    "absence_personal_signals": {
+      "original": 0.3675392670157068,
+      "polished": 0.40287958115183253,
+      "diff": 0.03534031413612566,
+      "wilcoxon_p": 3.0472268911894424e-06
+    },
+    "repetition_patterns": {
+      "original": 0.20968586387434554,
+      "polished": 0.2222513089005235,
+      "diff": 0.012565445026178013,
+      "wilcoxon_p": 0.02012532437143314
+    }
+  },
+  "polishing_gemini_classifier": {
+    "n_train": 388,
+    "n_pairs": 191,
+    "fpr_original": 0.14136125654450263,
+    "fpr_polished": 0.27225130890052357,
+    "flipped_human_to_ai": 30,
+    "flipped_ai_to_human": 5
+  },
+  "ai_reference_gemini_s1": {
+    "standardized_structure": 0.4146333333333334,
+    "predictable_criticism": 0.4896,
+    "excessive_balance": 0.5910666666666667,
+    "linguistic_homogeneity": 0.5366666666666666,
+    "generic_domain_language": 0.44580000000000003,
+    "conceptual_feedback": 0.46903333333333336,
+    "absence_personal_signals": 0.36823333333333336,
+    "repetition_patterns": 0.3927666666666666
+  },
+  "human_reference_gemini_s1": {
+    "standardized_structure": 0.3424999999999999,
+    "predictable_criticism": 0.3005,
+    "excessive_balance": 0.32449999999999996,
+    "linguistic_homogeneity": 0.3450000000000001,
+    "generic_domain_language": 0.3155,
+    "conceptual_feedback": 0.5535000000000001,
+    "absence_personal_signals": 0.41720000000000007,
+    "repetition_patterns": 0.2328
+  }
+}

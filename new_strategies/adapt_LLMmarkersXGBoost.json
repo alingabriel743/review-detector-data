@@ -1,0 +1,54 @@
+{
+ "LLM markers, XGBoost|0": {
+  "recall": {
+   "blind_claude": 0.0,
+   "blind_gemini": 0.0,
+   "blind_gpt": 0.0,
+   "neutral_claude": 0.12,
+   "neutral_gemini": 0.0,
+   "paraphrase_gemini": 0.058156745476840986
+  },
+  "recall_all": 0.02969279091280683,
+  "fpr": 0.0038964303670186023,
+  "auc": 0.7295587940229165
+ },
+ "LLM markers, XGBoost|10": {
+  "recall": {
+   "blind_claude": 0.556,
+   "blind_gemini": 0.39353061224489794,
+   "blind_gpt": 0.7550468523724337,
+   "neutral_claude": 0.916,
+   "neutral_gemini": 0.8880000000000001,
+   "paraphrase_gemini": 0.9070348299378267
+  },
+  "recall_all": 0.7359353824258598,
+  "fpr": 0.009092225784863106,
+  "auc": 0.9763337016167825
+ },
+ "LLM markers, XGBoost|20": {
+  "recall": {
+   "blind_claude": 0.68,
+   "blind_gemini": 0.5286734693877551,
+   "blind_gpt": 0.8784683533520742,
+   "neutral_claude": 0.952,
+   "neutral_gemini": 0.9199999999999999,
+   "paraphrase_gemini": 0.9422390981649205
+  },
+  "recall_all": 0.8168968201507916,
+  "fpr": 0.01297134238310709,
+  "auc": 0.9810875094172357
+ },
+ "LLM markers, XGBoost|50": {
+  "recall": {
+   "blind_claude": 0.7719999999999999,
+   "blind_gemini": 0.7088027210884353,
+   "blind_gpt": 0.9456959706959707,
+   "neutral_claude": 0.992,
+   "neutral_gemini": 0.9559999999999998,
+   "paraphrase_gemini": 0.9816986855409503
+  },
+  "recall_all": 0.8926995628875593,
+  "fpr": 0.014270707433932989,
+  "auc": 0.9905915734739839
+ }
+}

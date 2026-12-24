@@ -1,0 +1,87 @@
+{
+  "model": "distilbert-base-uncased",
+  "epochs": 3,
+  "lr": 2e-05,
+  "max_len": 512,
+  "train_seconds": 261.45184111595154,
+  "inference_ms_per_review": 9.390148126580026,
+  "holdout": {
+    "n": 1090,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "tn": 490,
+    "fp": 0,
+    "fn": 0,
+    "tp": 600,
+    "auc_roc": 1.0,
+    "brier": 0.00010154639564816814
+  },
+  "holdout_ci": {
+    "accuracy": [
+      1.0,
+      1.0
+    ],
+    "precision": [
+      1.0,
+      1.0
+    ],
+    "recall": [
+      1.0,
+      1.0
+    ],
+    "f1": [
+      1.0,
+      1.0
+    ],
+    "auc_roc": [
+      0.9999999999999999,
+      1.0
+    ],
+    "fpr": [
+      0.0,
+      0.0
+    ],
+    "fnr": [
+      0.0,
+      0.0
+    ]
+  },
+  "recall_by_ai_source": {
+    "genreview_ai_neutral": 1.0,
+    "adversarial_bedrock_claude": 1.0,
+    "adversarial_gpt": 1.0
+  },
+  "external_fpr": {
+    "ICLR 2024": {
+      "n": 200,
+      "fp": 0,
+      "fpr": 0.0,
+      "fpr_ci95_cluster": [
+        0.0,
+        0.0
+      ]
+    },
+    "eLife": {
+      "n": 600,
+      "fp": 3,
+      "fpr": 0.005,
+      "fpr_ci95_cluster": [
+        0.0,
+        0.011494725499092556
+      ]
+    },
+    "EGU": {
+      "n": 101,
+      "fp": 1,
+      "fpr": 0.009900990099009901,
+      "fpr_ci95_cluster": [
+        0.0,
+        0.03260869565217391
+      ]
+    }
+  }
+}

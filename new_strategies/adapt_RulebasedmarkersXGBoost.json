@@ -1,0 +1,54 @@
+{
+ "Rule-based markers, XGBoost|0": {
+  "recall": {
+   "blind_claude": 0.012,
+   "blind_gemini": 0.016414965986394556,
+   "blind_gpt": 0.020256410256410257,
+   "neutral_claude": 0.0,
+   "neutral_gemini": 0.0,
+   "paraphrase_gemini": 0.0
+  },
+  "recall_all": 0.008111896040467468,
+  "fpr": 0.03892351642643812,
+  "auc": 0.7215211151915907
+ },
+ "Rule-based markers, XGBoost|10": {
+  "recall": {
+   "blind_claude": 0.512,
+   "blind_gemini": 0.26654081632653065,
+   "blind_gpt": 0.27541357866939264,
+   "neutral_claude": 0.8959999999999999,
+   "neutral_gemini": 0.716,
+   "paraphrase_gemini": 0.398950153819676
+  },
+  "recall_all": 0.5108174248026,
+  "fpr": 0.049322931753784896,
+  "auc": 0.906443142082407
+ },
+ "Rule-based markers, XGBoost|20": {
+  "recall": {
+   "blind_claude": 0.652,
+   "blind_gemini": 0.36068027210884357,
+   "blind_gpt": 0.43958684726126585,
+   "neutral_claude": 0.96,
+   "neutral_gemini": 0.808,
+   "paraphrase_gemini": 0.5060796420196632
+  },
+  "recall_all": 0.621057793564962,
+  "fpr": 0.057107967996164334,
+  "auc": 0.9278063467392856
+ },
+ "Rule-based markers, XGBoost|50": {
+  "recall": {
+   "blind_claude": 0.772,
+   "blind_gemini": 0.5295714285714286,
+   "blind_gpt": 0.5799454808757135,
+   "neutral_claude": 0.9879999999999999,
+   "neutral_gemini": 0.9399999999999998,
+   "paraphrase_gemini": 0.6971753114041692
+  },
+  "recall_all": 0.7511153701418852,
+  "fpr": 0.07005417211883905,
+  "auc": 0.9522347128194187
+ }
+}
