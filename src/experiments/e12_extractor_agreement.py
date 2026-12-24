@@ -38,9 +38,6 @@ def compare(a: pd.DataFrame, b: pd.DataFrame) -> dict:
 
 
 def main():
-    # NOTE: data/features_gemini_crossllm.csv (earlier Gemini re-extraction) is NOT used: 284/300
-    # rows are all-zero fallback vectors from failed API/JSON parses. Independent LLM re-scoring
-    # is done in E13 (CLI-based, validated parses).
     res = {}
     # pairwise agreement on the AI/human decision (XGBoost trained on Claude features)
     df = load_corpus()

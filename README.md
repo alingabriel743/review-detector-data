@@ -8,14 +8,15 @@ Data, marker scores, split identifiers, code and results for *Are we still able 
 | --- | --- |
 | `data/corpus_deduplicated.csv` | 3,634 unique reviews (1,634 human, 2,000 AI-generated) of 2,538 manuscripts, with the eight marker scores |
 | `data/splits_grouped.csv` | Manuscript group, hold-out partition (2,544 / 1,090) and the fold of each review in the five cross-validation repeats |
-| `data/features_cache.csv`, `data/dataset.csv` | The 7,772 rows collected, before duplicates and entries that are not reviews were removed |
+| `data/features_cache.csv` | The 7,772 rows collected, before duplicates and entries that are not reviews were removed |
 | `data/features_cache_rulebased.csv` | Scores of the deterministic rule-based extractor |
 | `data/peerread_review_type.csv` | Entry type of each PeerRead text (official review or other post) |
 | `data/recent_reviews_iclr2024.csv`, `data/elife_biomedical_reviews.csv`, `data/egu_geoscience_reviews.csv` | External human reviews |
 | `data/polished_reviews.csv` | Human reviews before and after grammar-only polishing |
-| `earlier_version/` | Models, results and demo code from before deduplication, kept for reference only |
 
 ## Code and results
+
+`src/data_loader.py`, `src/feature_extractor.py` and `src/cross_validation/` contain the scripts used to collect, polish and score the reviews.
 
 Run the scripts from `src/experiments/` (`run_all.sh` gives the order). Results are written to `outputs/experiments/`.
 
